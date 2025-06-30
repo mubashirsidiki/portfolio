@@ -3,61 +3,97 @@
 ### Work Experience
 
 <p>
-<img src="../../images/about_me/mazikglobal_2.png" alt="Smiley face image"
-style="float:left; width:65px; height:65px;">
+<img src="../../images/about_me/mazikglobal_2.png" alt="Mazik Global logo"
+style="float:left; width:80px; height:80px;">
 <span style="vertical-align:bottom">
-&nbsp; <a href="https://quisitive.com/" target="_blank">MaziGlobal Pakistan (a Quisitive company)</a> <br>
-&nbsp 2023 – Present
+&nbsp; <a href="https://quisitive.com/" target="_blank">Mazik Global (a Quisitive company)</a> <br>
+&nbsp; <strong>Senior Solution Engineer</strong> <br>
+&nbsp; <em>Microsoft Partner specializing in Azure cloud solutions</em> <br>
+&nbsp; 2023 – Present
 </span>
 </p>
 
-Lead the development and implementation of algorithms (Tech Department):
+**Key Responsibilities:**
+• **API Development & Microservices**: Designed and developed scalable APIs and microservices architecture on Microsoft Azure platform
 
-* Prospects: Strategies and customer acquisition in life insurance.
-* Analyzed former clients to improve retention in life insurance.
-* Successful implementation of a life insurance fraud detection model.
-* Managed efficient handling of redemptions and transfers of Mutual Funds.
-* Contributed to the formulation and development of policies related to Artificial Intelligence
-(AI).
+• **AI/ML Integration**: Implemented comprehensive AI solutions using Azure's AI stack including:
+  - Azure Foundry and Azure AI Services
+  - Azure Video Indexer and Azure Language Service
+  - Azure AI Search and Azure OpenAI Foundry Models
+  - Azure AI Document Intelligence
+
+• **Infrastructure as Code (IaC)**: Led deployment automation using both Terraform and Bicep, significantly reducing manual deployment time
+
+• **DevOps & CI/CD**: Architected and implemented GitHub Actions pipelines for automated deployments to Web Apps and Function Apps across multiple environments (Dev, UAT, Production)
+
+• **Process Optimization**: Developed one-click deployment solutions that eliminated manual processes, saving significant developer time and enabling seamless resource creation across preferred environments
+
+• **Data Engineering**: Executed comprehensive Microsoft Fabric Data Engineering project featuring:
+  - OneLake and Medallion architecture implementation
+  - Fabric Data Factory with dynamic ETL pipelines
+  - PySpark for big data transformation and dimensional modeling
+  - Delta Parquet tables with data virtualization using shortcuts
+  - Cross-database queries and API data integration
+  - CI/CD deployment pipelines for data workflows
 
 <hr size="30">
 
 <p>
-<img src="../../images/about_me/seedinov.png" alt="Smiley face image"
+<img src="../../images/about_me/seedinov.png" alt="Seedinov logo"
 style="float:left; width:65px; height:65px;">
 <span style="vertical-align:bottom">
-&nbsp <strong> AI/ML Engineer</strong> <br>
 &nbsp; <a href="https://www.seedinov.com/" target="_blank">Seedinov</a> <br>
-&nbsp 2021 – 2023
+&nbsp; <strong>AI/ML Engineer</strong> <br>
+&nbsp; 2021 – 2023
 </span>
 </p>
 
-* Leading AI initiatives by conducting research, designing solutions, optimizing architectures, and deploying AI-driven projects, leveraging
-OpenAI, TensorFlow, and PyTorch frameworks.
-* Supervised a small team of AI developers to deliver high-impact solutions and conduct performance optimizations.
-* Managed full project lifecycles involving client interactions, BRD creation, system architecture, and cross-functional coordination across
-frontend, backend, and database teams, while personally developing AI-focused microservices.
-* Oversaw deployment processes by creating CI/CD pipelines, configuring servers, and ensuring reliable and scalable rollout of AI
-applications.
-* Successfully delivered client projects like Beacon House GenAI Presentation, Medical-Chatbot (personalized medical assistance), Vodio-AI
-(blog-to-dialogue conversion), and Project-S (Quick-Scope Time analysis in gaming). See the full list in the Projects Section.
+**Key Responsibilities:**
+• **AI Research & Development**: Spearheaded AI initiatives from research and solution design to architecture optimization and production deployment
+
+• **Team Leadership**: Supervised a team of AI developers, delivering high-impact solutions and conducting performance optimizations across multiple client projects
+
+• **Computer Vision Solutions**: Developed advanced computer vision applications using:
+  - OpenCV, YOLO, and Ultralytics frameworks
+  - Custom object detection and image processing pipelines
+
+• **Generative AI Implementation**: Built comprehensive GenAI solutions including:
+  - LLM integration (OpenAI, Claude, Gemini) via APIs and local models (Llama, DeepSeek)
+  - Model fine-tuning and custom training pipelines
+  - Image generation using DreamBooth techniques
+
+• **Backend Architecture**: Designed and developed robust API endpoints and microservices for mobile and web applications, featuring:
+  - Database optimization and ORM implementation
+  - Authentication systems and DTO management
+  - Project flow management with Redis/FastAPI state management
+  - Rate limiting and security implementations
+
+• **Cloud Operations**: Managed AWS infrastructure including EC2 deployments, S3 storage solutions, and Docker containerization
 
 <hr size="30">
 
 ### Teaching Experience
 
 <p>
-<img src="../../images/about_me/techmazone.png" alt="Smiley face image"
-style="float:left; width:65px; height:65px;">
+<img src="../../images/about_me/techmazone.png" alt="TechmaZone logo"
+style="float:left; width:100px; height:80px;">
 <span style="vertical-align:bottom">
-&nbsp; <a href="https://www.techmazone.com/" target="_blank"> TechmaZone</a> <br>
-&nbsp Karachi, Pakistan. <br>
-&nbsp 2022 - 2023
+&nbsp; <a href="https://www.techmazone.com/" target="_blank">TechmaZone</a> <br>
+&nbsp; <strong>Data Science Trainer</strong> <br>
+&nbsp; Karachi, Pakistan <br>
+&nbsp; 2022 - 2023
 </span>
 </p>
 
-* Delivered training sessions on Data Science and AI, enhancing team skillsets and knowledge.
-* Conducted AI research to support innovation and improve company projects.
-* Developed and updated training materials based on industry trends and emerging technologies.
+**Key Responsibilities:**
+• **Curriculum Development**: Designed and delivered comprehensive "Applied Data Science with Python" program covering Python programming, data analysis, data science, and machine learning
+
+• **Educational Excellence**: Conducted engaging lectures, created regular assessments and assignments, and provided detailed assignment reviews
+
+• **Student Mentorship**: Led doubt-clearing sessions and provided career consultation to students on job acquisition strategies
+
+• **Performance Recognition**: Awarded "Best Data Science Trainer" for exceptional teaching performance and student outcomes
+
+• **Academic Leadership**: Maintained high student engagement and success rates through innovative teaching methodologies and personalized guidance
 
 <hr size="30">

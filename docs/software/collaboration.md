@@ -1,135 +1,126 @@
 # Collaboration 
 
-## [Pandas](https://github.com/pandas-dev/pandas)
+## Stack Overflow
 
-<a href="https://github.com/pandas-dev/pandas"><img alt="Link" src="https://img.shields.io/badge/Pandas-package-blue" style="float:left; padding-right:10px" ></a>
-![GitHub Repo stars](https://img.shields.io/github/stars/pandas-dev/pandas?style=social)
-![GitHub Repo forks](https://img.shields.io/github/forks/pandas-dev/pandas?style=social)
+### **Stack Overflow**
+
+<a href="https://stackoverflow.com/users/16115413/mubashir-ahmed-siddiqui"><img alt="Link" src="https://img.shields.io/badge/StackOverflow-Profile-orange" style="float:left; padding-right:10px" ></a>
+![Stack Overflow Reputation](https://img.shields.io/badge/Reputation-539-brightgreen)
+![Stack Overflow Badges](https://img.shields.io/badge/Badges-19-blue)
 
 <p>
-  <a href="https://github.com/pandas-dev/pandas">
-    <img src="../../images/research/pandas.png"
-      style="float:left; width:80px; height:80px;">
+  <a href="https://stackoverflow.com/users/16115413/mubashir-ahmed-siddiqui">
+    <img src="../../images/collabration/stackoverflow.png"
+      style="float:left; width:80px; height:80px; margin-right:10px;">
   </a>
   <span style="vertical-align:bottom">
-    &nbsp;<strong>pandas: powerful Python data analysis toolkit</strong> <br>
-    &nbsp;Pandas DataFrame Repository.<br> <br><br>
+    &nbsp;<strong>📘 Profile Summary</strong> <br>
+    &nbsp;🌐 <a href="https://stackoverflow.com/users/16115413/mubashir-ahmed-siddiqui">Visit Profile By Clicking Here</a><br>
+    &nbsp;📅 Member since: 4 years ago | 🏆 Reputation: 539<br>
+    &nbsp;📊 Impact: Reached ~28,000 people<br><br>
+    &nbsp; <strong>Top Tags</strong>: `python` (15 posts), `artificial-intelligence`, `llama-index`<br>
+    &nbsp; <strong>Activity</strong>: 12 answers, 7 questions, 109 votes cast<br>
+    &nbsp; <strong>Badges</strong>: 2 Silver, 17 Bronze (Yearling, Tag Editor, Vox Populi)<br>
   </span>
 </p>
 
 <hr size="30">
 
+## GitHub
 
+### **Traversaal AI – AgentPro**
 
-## [Polars-Book](https://github.com/pola-rs/polars-book)
-<a href="https://github.com/pola-rs/polars"><img alt="Link" src="https://img.shields.io/badge/Polars-package-blue" style="float:left; padding-right:10px" ></a>
-![GitHub Repo stars](https://img.shields.io/github/stars/pola-rs/polars?style=social)
-![GitHub Repo forks](https://img.shields.io/github/forks/pola-rs/polars?style=social)
-
+<a href="https://github.com/traversaal-ai/AgentPro"><img alt="Link" src="https://img.shields.io/badge/Traversaal-AgentPro-blue" style="float:left; padding-right:10px" ></a>
+![GitHub Repo stars](https://img.shields.io/github/stars/traversaal-ai/AgentPro?style=social)
+![GitHub Repo forks](https://img.shields.io/github/forks/traversaal-ai/AgentPro?style=social)
 
 <p>
-  <a href="https://github.com/pola-rs/polars-book">
-    <img src="../../images/research/polars.png"
-      style="float:left; width:120px; height:80px;">
+  <a href="https://github.com/traversaal-ai/AgentPro">
+    <img src="../../images/collabration/agentpro.png"
+      style="float:left; width:80px; height:80px; margin-right:10px;">
   </a>
   <span style="vertical-align:bottom">
-    &nbsp;<strong>Book documentation of the Polars DataFrame library</strong> <br>
-    &nbsp;User Guide for the Polars DataFrame library. <br> <br><br>
+    &nbsp;<strong><a href="https://github.com/traversaal-ai/AgentPro/pull/11">PR #11</a> | Merged on May 4, 2025</strong> <br>
+    &nbsp;📁 Repo: <a href="https://github.com/traversaal-ai/AgentPro">traversaal-ai/AgentPro</a><br>
+    &nbsp;🚀 Added Silverline project as part of 'Team Going Merry' for the Traversaal x Optimized AI Hackathon 2025.<br><br>
+    &nbsp;* Integrated a full-stack app with:<br>
+    &nbsp;&nbsp;&nbsp;* FastAPI backend<br>
+    &nbsp;&nbsp;&nbsp;* Next.js frontend<br>
+    &nbsp;&nbsp;&nbsp;* Twilio dialer integration<br>
+    &nbsp;* Docker + manual run support<br>
+    &nbsp;* Included architecture diagram & README with usage instructions<br>
+    &nbsp;🔧 +21,743 lines, 140 files<br><br>
+  </span>
+</p>
+
+<hr size="30">
+
+### **Soul Machines – Orchestration Node.js**
+
+<a href="https://github.com/soulmachines/orchestration-nodejs"><img alt="Link" src="https://img.shields.io/badge/SoulMachines-Orchestration-blue" style="float:left; padding-right:10px" ></a>
+![GitHub Repo stars](https://img.shields.io/github/stars/soulmachines/orchestration-nodejs?style=social)
+![GitHub Repo forks](https://img.shields.io/github/forks/soulmachines/orchestration-nodejs?style=social)
+
+<p>
+  <a href="https://github.com/soulmachines/orchestration-nodejs">
+    <img src="../../images/collabration/soulmachines.jpg"
+      style="float:left; width:80px; height:80px; margin-right:10px;">
+  </a>
+  <span style="vertical-align:bottom">
+    &nbsp;<strong><a href="https://github.com/soulmachines/orchestration-nodejs/pull/2">PR #2</a> | Open</strong> <br>
+    &nbsp;📁 Repo: <a href="https://github.com/soulmachines/orchestration-nodejs">soulmachines/orchestration-nodejs</a><br>
+    &nbsp;🧠 Added Python implementation of the orchestration example for accessibility<br><br>
+    &nbsp;* Rewrote Node.js orchestration example in FastAPI (Python)<br>
+    &nbsp;* Beginner-friendly README with full setup + usage instructions<br>
+    &nbsp;* Designed to help newcomers struggling with initial setup<br>
+    &nbsp;🔧 +1,660 lines**, 16 files changed<br><br>
   </span>
 </p>
 <hr size="30">
 
-## [Fastmatrix-Book](https://github.com/fralfaro/fastmatrix-book)
-<a href="https://github.com/faosorios/fastmatrix"><img alt="Link" src="https://img.shields.io/badge/Fastmatrix-package-blue" style="float:left; padding-right:10px" ></a>
-![GitHub Repo stars](https://img.shields.io/github/stars/faosorios/fastmatrix?style=social)
-![GitHub Repo forks](https://img.shields.io/github/forks/faosorios/fastmatrix?style=social)
+### **LangChain AI – React Voice Agent**
 
+<a href="https://github.com/langchain-ai/react-voice-agent"><img alt="Link" src="https://img.shields.io/badge/LangChain-ReactVoiceAgent-blue" style="float:left; padding-right:10px" ></a>
+![GitHub Repo stars](https://img.shields.io/github/stars/langchain-ai/react-voice-agent?style=social)
+![GitHub Repo forks](https://img.shields.io/github/forks/langchain-ai/react-voice-agent?style=social)
 
 <p>
-  <a href="https://github.com/fralfaro/fastmatrix-book">
-    <img src="../../images/research/rlogo.png"
-      style="float:left; width:80px; height:80px;">
+  <a href="https://github.com/langchain-ai/react-voice-agent">
+    <img alt="Link" src="../../images/about_me/langchain.png" style="float:left; padding-right:10px " width="95" height="90" >
   </a>
   <span style="vertical-align:bottom">
-    &nbsp;<strong>Book documentation of the Fastmatrix library</strong> <br>
-    &nbsp;User Guide for the Fastmatrix library. <br> <br><br>
+    &nbsp;<strong><a href="https://github.com/langchain-ai/react-voice-agent/pull/15">PR #15</a> | Open</strong> <br>
+    &nbsp;📁 Repo: <a href="https://github.com/langchain-ai/react-voice-agent">langchain-ai/react-voice-agent</a><br>
+    &nbsp;🎤 Improved real-time voice agent project<br><br>
+    &nbsp;*  Fixed async output chunk issue in agent.py<br>
+    &nbsp;*  Added support for voice selection (6 OpenAI voices)<br>
+    &nbsp;*  Enabled `.env` support via `python-dotenv`<br>
+    &nbsp;*  Added `package-lock.json` for consistent npm installs<br>
+    &nbsp;*  Updated README with beginner-friendly instructions<br>
+    &nbsp;🔧 +3,813 lines, 8 files<br><br>
   </span>
 </p>
 <hr size="30">
 
-## [TechScholl](https://github.com/JSConfCL/techschool)
-<a href="https://github.com/JSConfCL/techschool"><img alt="Link" src="https://img.shields.io/badge/Techscholl-workshop-blue" style="float:left; padding-right:10px" ></a>
-![GitHub Repo stars](https://img.shields.io/github/stars/JSConfCL/techschool?style=social)
-![GitHub Repo forks](https://img.shields.io/github/forks/JSConfCL/techschool?style=social)
+### **Twilio – OpenAI Realtime Voice Assistant (Python)**
+
+<a href="https://github.com/twilio-samples/speech-assistant-openai-realtime-api-python"><img alt="Link" src="https://img.shields.io/badge/Twilio-OpenAIVoiceAssistant-blue" style="float:left; padding-right:10px" ></a>
+![GitHub Repo stars](https://img.shields.io/github/stars/twilio-samples/speech-assistant-openai-realtime-api-python?style=social)
+![GitHub Repo forks](https://img.shields.io/github/forks/twilio-samples/speech-assistant-openai-realtime-api-python?style=social)
 
 <p>
-  <a href="https://github.com/JSConfCL/techschool">
-    <img src="../../images/research/js.png"
-      style="float:left; width:80px; height:80px;">
+  <a href="https://github.com/twilio-samples/speech-assistant-openai-realtime-api-python">
+    <img src="../../images/collabration/twilio.png"
+      style="float:left; width:80px; height:80px; margin-right:10px;">
   </a>
   <span style="vertical-align:bottom">
-    &nbsp;<strong>Workshops material - JS Chile</strong> <br>
-    &nbsp;Workshops material for students. <br> <br><br>
+    &nbsp;<strong><a href="https://github.com/twilio-samples/speech-assistant-openai-realtime-api-python/pull/43">PR #43</a> | Open</strong> <br>
+    &nbsp;📁 Repo: <a href="https://github.com/twilio-samples/speech-assistant-openai-realtime-api-python">twilio-samples/speech-assistant-openai-realtime-api-python</a><br>
+    &nbsp;🔧 Fixed WebSocket compatibility issues<br><br>
+    &nbsp;* Updated header key from `extra_headers` → `additional_headers`<br>
+    &nbsp;* Replaced `.open` checks with proper `.state.name == 'OPEN'` verification<br>
+    &nbsp;* Followed official WebSockets library breaking changes<br>
+    &nbsp;🔧 Net change: ±3 lines<br><br>
   </span>
 </p>
-<hr size="30">
-
-## [AdvancedAnalyticsLabs](https://github.com/CBravoR/AdvancedAnalyticsLabs)
-<a href="https://github.com/CBravoR/AdvancedAnalyticsLabs"><img alt="Link" src="https://img.shields.io/badge/AdvancedAnalyticsLabs-course-blue" style="float:left; padding-right:10px" ></a>
-![GitHub Repo stars](https://img.shields.io/github/stars/CBravoR/AdvancedAnalyticsLabs?style=social)
-![GitHub Repo forks](https://img.shields.io/github/forks/CBravoR/AdvancedAnalyticsLabs?style=social)
-
-<p>
-  <a href="https://github.com/CBravoR/AdvancedAnalyticsLabs">
-    <img src="../../images/research/gh.png"
-      style="float:left; width:80px; height:80px;">
-  </a>
-  <span style="vertical-align:bottom">
-    &nbsp;<strong>Statistics and Business course material - Cristian Bravo</strong> <br>
-    &nbsp;Analytics labs notebooks (for BSc and MSc courses).  <br> <br><br>
-  </span>
-</p>
-<hr size="30">
-
-## [dviz-course](https://github.com/yy/dviz-course)
-<a href="https://github.com/yy/dviz-course"><img alt="Link" src="https://img.shields.io/badge/dviz--course-course-blue" style="float:left; padding-right:10px" ></a>
-![GitHub Repo stars](https://img.shields.io/github/stars/yy/dviz-course?style=social)
-![GitHub Repo forks](https://img.shields.io/github/forks/yy/dviz-course?style=social)
-
-<p>
-  <a href="https://github.com/yy/dviz-course">
-    <img src="../../images/research/gh.png"
-      style="float:left; width:80px; height:80px;">
-  </a>
-  <span style="vertical-align:bottom">
-    &nbsp;<strong>Data visualization course material - YY Ahn</strong> <br>
-    &nbsp;Data visualization course material. <br> <br><br>
-  </span>
-</p>
-<hr size="30">
-
-## Python Packages
-
-<p>
-<img src="../../images/research/python.png" alt="Smiley face image"
-style="float:left; width:65px; height:65px;">
-<span style="vertical-align:bottom">
-&nbsp <strong> Python </strong> <br>
-&nbsp Machine Learning Packeges <br><br>
-</span>
-</p>
-
-
-I contribute as developer/maintainer of the following Python packages:
-
-
-### [Fastmatrix](https://gitlab.com/fralfaro/fastmatrix)
-<a href="https://gitlab.com/FAAM/fastmatrix"><img alt="Link" src="https://img.shields.io/badge/fastmatrix-package-blue" style="float:left; padding-right:10px" ></a>
-<a href="https://www.python.org/downloads/release/python-380/"><img alt="Link" src="https://img.shields.io/badge/python-3.8-blue.svg" style="float:left; padding-right:10px" ></a>
-&nbsp;
-
-_**Fast computation of some matrices useful in statistics**_
-
-Yet another R package for matrices. It contains a small set of functions to fast computation of some matrices and operations useful in statistics.
-
-> **Note**: This repository is an alternative to [faosorios/fastmatrix](https://github.com/faosorios/fastmatrix). This repository is just a transformation of packages from R to Python.
+<hr size="30"> 
