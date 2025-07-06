@@ -1,6 +1,6 @@
 # Collaboration 
 
-## Stack Overflow
+## <span style="color:white">Stack Overflow</span>
 
 ### **Stack Overflow**
 
@@ -26,7 +26,47 @@
 
 <hr size="30">
 
-## GitHub
+## <span style="color:white">GitHub</span>
+
+### **Hoopoes**
+
+<a href="https://github.com/Hoopoes"><img alt="Link" src="https://img.shields.io/badge/Hoopoes-OpenSourceCommunity-blue" style="float:left; padding-right:10px" ></a>
+
+<br>
+
+<p>
+  <a href="https://github.com/Hoopoes">
+    <img src="../../images/collabration/hoopoes.jpeg"
+      style="float:left; width:80px; height:80px; margin-right:10px;">
+  </a>
+  <span style="vertical-align:bottom">
+    &nbsp;<strong>Co-Founder at Hoopoes</strong> <br>
+    &nbsp;📁 Repo: <a href="https://github.com/Hoopoes">Hoopoes</a><br>
+    &nbsp;🌐 I am the Co-Founder of Hoopoes, an open-source community from Pakistan focused on fostering collaboration in software development.<br><br>
+    Our community brings together passionate developers to work on impactful projects, such as CodersInventory, a curated collection of useful code snippets, and FastStart, a starter kit for building backend microservices with FastAPI.<br><br>
+  </span>
+</p>
+
+#### **FastStart**
+
+<a href="https://github.com/Hoopoes/FastStart"><img alt="Link" src="https://img.shields.io/badge/FastStart-MicroservicesStarterKit-blue" style="float:left; padding-right:10px" ></a>
+![GitHub Repo stars](https://img.shields.io/github/stars/Hoopoes/FastStart?style=social)
+
+<p>
+  <a href="https://github.com/Hoopoes/FastStart">
+    <img src="../../images/about_me/fastapi.png"
+      style="float:left; width:80px; height:80px; margin-right:10px;">
+  </a>
+  <span style="vertical-align:bottom">
+    &nbsp;<strong>FastStart</strong> <br>
+    &nbsp;📁 Repo: <a href="https://github.com/Hoopoes/FastStart">Hoopoes/FastStart</a><br>
+    &nbsp;🌐 FastStart is a starter kit for building backend microservices with FastAPI.<br><br>
+    &nbsp;* Includes pre-configured FastAPI setup for rapid development.<br>
+    &nbsp;* Features authentication, database integration, and API documentation.<br>
+    &nbsp;* Designed for scalability and ease of use.<br><br>
+  </span>
+</p>
+<hr size="30">
 
 ### **Traversaal AI – AgentPro**
 
@@ -123,4 +163,4 @@
     &nbsp;🔧 Net change: ±3 lines<br><br>
   </span>
 </p>
-<hr size="30"> 
+<hr size="30">

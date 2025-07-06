@@ -48,7 +48,6 @@ style="float:left; width:65px; height:65px;">
 </span>
 </p>
 
-**Key Responsibilities:**
 • **AI Research & Development**: Spearheaded AI initiatives from research and solution design to architecture optimization and production deployment
 
 • **Team Leadership**: Supervised a team of AI developers, delivering high-impact solutions and conducting performance optimizations across multiple client projects
@@ -70,6 +69,7 @@ style="float:left; width:65px; height:65px;">
 
 • **Cloud Operations**: Managed AWS infrastructure including EC2 deployments, S3 storage solutions, and Docker containerization
 
+
 <hr size="30">
 
 ### Teaching Experience
@@ -80,7 +80,7 @@ style="float:left; width:100px; height:80px;">
 <span style="vertical-align:bottom">
 &nbsp; <a href="https://www.techmazone.com/" target="_blank">TechmaZone</a> <br>
 &nbsp; <strong>Data Science Trainer</strong> <br>
-&nbsp; Karachi, Pakistan <br>
+<!-- &nbsp; Karachi, Pakistan <br> -->
 &nbsp; 2022 - 2023
 </span>
 </p>
@@ -95,5 +95,29 @@ style="float:left; width:100px; height:80px;">
 • **Performance Recognition**: Awarded "Best Data Science Trainer" for exceptional teaching performance and student outcomes
 
 • **Academic Leadership**: Maintained high student engagement and success rates through innovative teaching methodologies and personalized guidance
+
+<hr size="30">
+
+
+<p>
+<img src="../../images/socialwork/amal.jpg" alt="Amal Academy logo"
+style="float:left; width:80px; height:75px;">
+<span style="vertical-align:bottom">
+&nbsp; <a href="https://www.amalacademy.org/" target="_blank">Amal Academy</a> <br>
+&nbsp; <strong>Career-Prep Fellow</strong> <br>
+<!-- &nbsp; Karachi, Pakistan <br> -->
+&nbsp; July 2022 - October 2022
+</span>
+</p>
+
+• Selected from 5,200+ applicants for a competitive fellowship founded by Stanford MBA graduates Benje Williams and Kunal Chawla, supported by Stanford University, UNDP, and PepsiCo
+
+• Completed 150+ hours of intensive training in communication, leadership, career readiness, and entrepreneurial thinking
+
+• Gained practical skills through mock interviews, group presentations, networking, and scenario-based projects
+
+• Collaborated with a diverse cohort of fellows from across Pakistan in an immersive and interactive learning environment
+
+• Led a final capstone social work project in the slums of Karachi in partnership with the Imtiaz Naqvi Foundation: conducted educational sessions and fun activities for underprivileged children, distributing stationery (coloring books, notebooks), and snacks to engage and support their learning experience.
 
 <hr size="30">
