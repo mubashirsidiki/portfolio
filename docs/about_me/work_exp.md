@@ -9,7 +9,7 @@ style="float:left; width:80px; height:80px;">
 &nbsp; <a href="https://quisitive.com/" target="_blank">Mazik Global (a Quisitive company)</a> <br>
 &nbsp; <strong>Senior Solution Engineer</strong> <br>
 &nbsp; <em>Microsoft Partner specializing in Azure cloud solutions</em> <br>
-&nbsp; 2023 – Present
+&nbsp; January 2025 – Present
 </span>
 </p>
 
@@ -44,7 +44,7 @@ style="float:left; width:65px; height:65px;">
 <span style="vertical-align:bottom">
 &nbsp; <a href="https://www.seedinov.com/" target="_blank">Seedinov</a> <br>
 &nbsp; <strong>Lead AI/ML Engineer</strong> <br>
-&nbsp; 2021 – 2023
+&nbsp; December 2023 – January 2025
 </span>
 </p>
 
