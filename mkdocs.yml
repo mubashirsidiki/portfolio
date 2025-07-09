@@ -7,9 +7,9 @@ site_author: Mubashir Ahmed
 site_description: Personal Portfolio
 
 # Repository
-repo_name: mubashirsidiki/portfolio
-repo_url: https://github.com/mubashirsidiki/portfolio
-edit_uri: edit/main/docs/
+# repo_name: mubashirsidiki/portfolio
+# repo_url: https://github.com/mubashirsidiki/portfolio
+# edit_uri: edit/main/docs/
 
 # Markdown extensions
 markdown_extensions:
@@ -44,7 +44,7 @@ extra_css:
 theme:
   name: dracula
   language: en
-  logo: images/yo2.png
+  logo: images/about_me/my_pic.jpg
   favicon: images/logo_fam.png
   features:
     - content.tabs.link
