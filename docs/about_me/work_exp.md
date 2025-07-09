@@ -43,7 +43,7 @@ style="float:left; width:80px; height:80px;">
 style="float:left; width:65px; height:65px;">
 <span style="vertical-align:bottom">
 &nbsp; <a href="https://www.seedinov.com/" target="_blank">Seedinov</a> <br>
-&nbsp; <strong>AI/ML Engineer</strong> <br>
+&nbsp; <strong>Lead AI/ML Engineer</strong> <br>
 &nbsp; 2021 – 2023
 </span>
 </p>
