@@ -46,7 +46,7 @@
 
 * [SQL (Advanced) Certificate](https://www.hackerrank.com/certificates/e9c27ddef599)
 * [Software Engineer Certificate](https://www.hackerrank.com/certificates/73f82e8747fc)
-* [Rest API (Intermediate) Certificate](https://www.hackerrank.com/certificates/rest-api-intermediate)
+* [Rest API (Intermediate) Certificate](https://www.hackerrank.com/certificates/90c2ead040b9)
 * [Problem Solving (Intermediate) Certificate](https://www.hackerrank.com/certificates/1595cbb3992e)
 
 <hr size="30">
