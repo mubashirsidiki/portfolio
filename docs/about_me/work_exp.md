@@ -48,6 +48,7 @@ style="float:left; width:65px; height:65px;">
 </span>
 </p>
 
+**Key Responsibilities:**
 • **AI Research & Development**: Spearheaded AI initiatives from research and solution design to architecture optimization and production deployment
 
 • **Team Leadership**: Supervised a team of AI developers, delivering high-impact solutions and conducting performance optimizations across multiple client projects
@@ -110,14 +111,15 @@ style="float:left; width:80px; height:75px;">
 </span>
 </p>
 
-• Selected from 5,200+ applicants for a competitive fellowship founded by Stanford MBA graduates Benje Williams and Kunal Chawla, supported by Stanford University, UNDP, and PepsiCo
+**Key Responsibilities:**
+• **Fellowship Selection**: Selected from 5,200+ applicants for a competitive fellowship founded by Stanford MBA graduates Benje Williams and Kunal Chawla, supported by Stanford University, UNDP, and PepsiCo
 
-• Completed 150+ hours of intensive training in communication, leadership, career readiness, and entrepreneurial thinking
+• **Professional Development**: Completed 150+ hours of intensive training in communication, leadership, career readiness, and entrepreneurial thinking
 
-• Gained practical skills through mock interviews, group presentations, networking, and scenario-based projects
+• **Skill Development**: Gained practical skills through mock interviews, group presentations, networking, and scenario-based projects
 
-• Collaborated with a diverse cohort of fellows from across Pakistan in an immersive and interactive learning environment
+• **Collaborative Learning**: Collaborated with a diverse cohort of fellows from across Pakistan in an immersive and interactive learning environment
 
-• Led a final capstone social work project in the slums of Karachi in partnership with the Imtiaz Naqvi Foundation: conducted educational sessions and fun activities for underprivileged children, distributing stationery (coloring books, notebooks), and snacks to engage and support their learning experience.
+• **Community Impact**: Led a final capstone social work project in the slums of Karachi in partnership with the Imtiaz Naqvi Foundation: conducted educational sessions and fun activities for underprivileged children, distributing stationery (coloring books, notebooks), and snacks to engage and support their learning experience.
 
 <hr size="30">
