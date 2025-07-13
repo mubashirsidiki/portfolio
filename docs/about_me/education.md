@@ -84,7 +84,7 @@
 
   For coursework, capstone projects, datasets, and supporting materials visit: [Coursework & Projects](https://github.com/mubashirsidiki/certifications_work/tree/main/JOHN%20HOPKINS%20Data%20Science%20Specialization)
 
-<hr size="30">
+<!-- <hr size="30">
 
 <p>
   <img src="../../images/about_me/michigan.png" alt="Smiley face image"
@@ -97,7 +97,7 @@
 
 * [Applied Data Science with Python](https://www.coursera.org/account/accomplishments/specialization/QD9GTEPCL6GC)
 
-  For coursework, capstone projects, datasets, and supporting materials visit: [Coursework & Projects](https://github.com/mubashirsidiki/certifications_work/tree/main/MICHIGAN%20Applied%20Data%20Science%20with%20Python%20Specialization)
+  For coursework, capstone projects, datasets, and supporting materials visit: [Coursework & Projects](https://github.com/mubashirsidiki/certifications_work/tree/main/MICHIGAN%20Applied%20Data%20Science%20with%20Python%20Specialization) -->
 
 <hr size="30">
 
