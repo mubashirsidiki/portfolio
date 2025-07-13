@@ -99,6 +99,7 @@ style="float:left; width:100px; height:80px;">
 
 <hr size="30">
 
+### Leadership & Professional Development Fellowship
 
 <p>
 <img src="../../images/socialwork/amal.jpg" alt="Amal Academy logo"
