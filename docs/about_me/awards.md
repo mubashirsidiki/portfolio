@@ -32,7 +32,7 @@ Check it on <a href="https://www.linkedin.com/posts/traversaal-ai_we-have-our-wi
 <img src="../../images/awards/fast_logo.png" alt="FAST NUCES Logo" style="float:left; width:75px; height:75px;">
 <span style="vertical-align:bottom; color:white;">
 &nbsp <strong> <a href="https://khi.nu.edu.pk/" target="_blank">FAST NUCES</a> </strong> <br>
-&nbsp Data Science Competition <br>
+&nbsp Data Analytics Competition <br>
 &nbsp 1st Position <br>
 &nbsp 2024 <br>
 </span>
