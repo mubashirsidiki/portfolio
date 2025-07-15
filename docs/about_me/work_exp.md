@@ -14,7 +14,6 @@ style="float:left; width:80px; height:80px;">
 </p>
 
 **Key Responsibilities:**
-
 <br>
 
 • **API Development & Microservices**: Designed and developed scalable APIs and microservices architecture on Microsoft Azure platform
@@ -52,7 +51,6 @@ style="float:left; width:65px; height:65px;">
 </p>
 
 **Key Responsibilities:**
-
 <br>
 
 • **AI Research & Development**: Spearheaded AI initiatives from research and solution design to architecture optimization and production deployment
@@ -93,7 +91,6 @@ style="float:left; width:100px; height:80px;">
 </p>
 
 **Key Responsibilities:**
-
 <br>
 
 • **Curriculum Development**: Designed and delivered comprehensive "Applied Data Science with Python" program covering Python programming, data analysis, data science, and machine learning
