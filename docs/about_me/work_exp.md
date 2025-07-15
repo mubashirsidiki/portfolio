@@ -122,9 +122,7 @@ style="float:left; width:80px; height:75px;">
 </p>
 
 **Key Responsibilities:**
-
 <br>
-
 • **Fellowship Selection**: Selected from 5,200+ applicants for a competitive fellowship founded by Stanford MBA graduates Benje Williams and Kunal Chawla, supported by Stanford University, UNDP, and PepsiCo
 
 • **Professional Development**: Completed 150+ hours of intensive training in communication, leadership, career readiness, and entrepreneurial thinking
