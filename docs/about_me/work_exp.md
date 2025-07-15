@@ -14,7 +14,9 @@ style="float:left; width:80px; height:80px;">
 </p>
 
 **Key Responsibilities:**
-&nbsp;
+
+<br>
+
 • **API Development & Microservices**: Designed and developed scalable APIs and microservices architecture on Microsoft Azure platform
 
 • **AI/ML Integration**: Implemented comprehensive AI solutions using Azure's AI stack including:
@@ -50,7 +52,9 @@ style="float:left; width:65px; height:65px;">
 </p>
 
 **Key Responsibilities:**
-&nbsp;
+
+<br>
+
 • **AI Research & Development**: Spearheaded AI initiatives from research and solution design to architecture optimization and production deployment
 
 • **Team Leadership**: Supervised a team of AI developers, delivering high-impact solutions and conducting performance optimizations across multiple client projects
@@ -89,7 +93,9 @@ style="float:left; width:100px; height:80px;">
 </p>
 
 **Key Responsibilities:**
-&nbsp;
+
+<br>
+
 • **Curriculum Development**: Designed and delivered comprehensive "Applied Data Science with Python" program covering Python programming, data analysis, data science, and machine learning
 
 • **Educational Excellence**: Conducted engaging lectures, created regular assessments and assignments, and provided detailed assignment reviews
@@ -116,7 +122,9 @@ style="float:left; width:80px; height:75px;">
 </p>
 
 **Key Responsibilities:**
-&nbsp;
+
+<br>
+
 • **Fellowship Selection**: Selected from 5,200+ applicants for a competitive fellowship founded by Stanford MBA graduates Benje Williams and Kunal Chawla, supported by Stanford University, UNDP, and PepsiCo
 
 • **Professional Development**: Completed 150+ hours of intensive training in communication, leadership, career readiness, and entrepreneurial thinking
