@@ -8,6 +8,7 @@ style="float:left; width:80px; height:80px;">
 <span style="vertical-align:bottom">
 &nbsp; <a href="https://mindorbi.com/" target="_blank">MindOrbi</a> <br>
 &nbsp; <strong>AI Product Engineer</strong> <br>
+<!-- &nbsp; <em>Remote, Part-time, United States</em> <br> -->
 <!-- &nbsp; <em>AI platform for job discovery, interview automation, and personalized career support</em> <br> -->
 &nbsp; Oct 2025 - Present
 </span>
