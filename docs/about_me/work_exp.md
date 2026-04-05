@@ -3,13 +3,43 @@
 ### Work Experience
 
 <p>
+<img src="../../images/about_me/mindorbi_logo.jpg" alt="MindOrbi logo"
+style="float:left; width:80px; height:80px;">
+<span style="vertical-align:bottom">
+&nbsp; <a href="https://mindorbi.com/" target="_blank">MindOrbi</a> <br>
+&nbsp; <strong>AI Product Engineer</strong> <br>
+<!-- &nbsp; <em>AI platform for job discovery, interview automation, and personalized career support</em> <br> -->
+&nbsp; Oct 2025 - Present
+</span>
+</p>
+
+**Key Responsibilities:**
+<br>
+
+• **AI Product Leadership**: Led two AI products, MindOrbi and Vera Voice, spanning interview automation, job discovery, recommendation systems, and voice-based workflows
+
+###### MindOrbi
+
+• **Job Intelligence Pipeline**: Built the job ingestion workflow that scraped listings, stored them in the database, and used an LLM to enrich raw postings with structured fields that were difficult to extract reliably with simple rules
+
+• **Recommendation & Reranking**: Designed the user-specific recommendation engine from onboarding and resume signals, using semantic retrieval with pgvector first and then reranking the filtered results with embeddings and PostgreSQL cosine distance to improve relevance beyond hard filters
+
+###### Vera Voice
+
+• **Voice Intake Automation**: Built a Twilio and LiveKit-based voice assistant for dental practices that handled concurrent inbound calls
+
+• **Call Classification & Tool Control**: Classified calls into structured fields so the system could route and process them reliably, while using tool calling for dynamic call control, routing, and workflow handling during live conversations
+
+<hr size="30">
+
+<p>
 <img src="../../images/about_me/mazikglobal_2.png" alt="Mazik Global logo"
 style="float:left; width:80px; height:80px;">
 <span style="vertical-align:bottom">
 &nbsp; <a href="https://quisitive.com/" target="_blank">Mazik Global (a Quisitive company)</a> <br>
-&nbsp; <strong>Senior Solution Engineer</strong> <br>
 &nbsp; <em>Microsoft Partner specializing in Azure cloud solutions</em> <br>
-&nbsp; 2025 – Present
+&nbsp; <strong>Senior Solution Engineer</strong> <br>
+&nbsp; Jan 2025 –  Oct 2025
 </span>
 </p>
 
