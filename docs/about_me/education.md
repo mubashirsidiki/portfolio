@@ -13,6 +13,8 @@
   </span>
 </p>
 
+**Relevant Coursework**: Programming (Python, Java, C/C++), Data Structures & Algorithms, Database Systems (SQL, MongoDB), Operating Systems, Computer Networks, Software Engineering
+
 <hr size="30">
 
 ### Certifications
