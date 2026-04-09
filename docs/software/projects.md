@@ -250,7 +250,7 @@ For detailed case study, visit [Henry AI SoulMachine Case Study](../case-studies
 
 <hr size="30">
 
-#### Mind Orbi Platform
+<!-- #### Mind Orbi Platform
 
 <p>
   <a href="../case-studies/mind-orbi.md">
@@ -263,7 +263,7 @@ Combines AI-powered chat, job scraping, and user-facing applications to deliver 
 
 For detailed case study, visit [Mind Orbi Case Study](../case-studies/mind-orbi.md).
 
-<hr size="30">
+<hr size="30"> -->
 
 #### Financial Document Assistant
 
