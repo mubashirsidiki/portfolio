@@ -2,14 +2,9 @@
 
 * **Profession**: 📊 AI/Software Engineer
 * **Current Work**: 
+    * 💻 AI Product Engineer @ [MindOrbi](https://mindorbi.com/) *(Oct 2025 - Present)*
     * 💻 Senior Solutions Engineer @ [MazikGlobal Pakistan (a Quisitive Company)](https://quisitive.com/)
     * 💻 Lead AI/ML Engineer @ [Seedinov](https://seedinov.com/)
-
-### Latest Experience
-
-* 💻 **AI Product Engineer @ [MindOrbi](https://mindorbi.com/)**  
-  *Oct 2025 - Present*  
-  Building AI products for job discovery, interview automation, recommendations, and voice workflows.
 
 ### Interests
 📜🏛️[Philosophize This!](https://www.youtube.com/watch?v=i1JplU2LPxY&list=PLkWmdZ4mDkCvAHTcBhb0w85-pA3g6lW9T) | ⛩️愛[Anime](https://www.youtube.com/watch?v=8oS42fo_Gyo)
