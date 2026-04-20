@@ -13,7 +13,8 @@
 ☑️ Machine/Deep Learning.  <br> 
 ☑️ Competitive ML & Programming. <br> 
 ☑️ Azure Data Engineering. <br> 
-☑️  Cloud (Azure/AWS/GCP/Local), Deployment, CI/CD Pipelines.
+☑️  Cloud (Azure/AWS/GCP/Local), Deployment, CI/CD Pipelines. <br>
+☑️ Workflow Automation (n8n).
 
 ### Contact Information
 

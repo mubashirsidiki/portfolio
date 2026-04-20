@@ -103,6 +103,8 @@ style="float:left; width:65px; height:65px;">
   - Project flow management with Redis/FastAPI state management
   - Rate limiting and security implementations
 
+• **No-Code / Low-Code Automation**: Built n8n-based automation flows to streamline internal processes and reduce repetitive manual coordination
+
 • **Cloud Operations**: Managed AWS infrastructure including EC2 deployments, S3 storage solutions, and Docker containerization
 
 
