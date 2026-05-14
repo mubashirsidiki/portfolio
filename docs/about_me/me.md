@@ -30,4 +30,4 @@
 
 - **Email**: mubashirsidiki@gmail.com
 - **Websites**: [Portfolio](https://mubashirsidiki.github.io/portfolio/)
-- **Curriculum Vitae**: [English](https://drive.google.com/file/d/1T-D9iYueYACYlV6_IwnMlH78_HLHUiu-/view)
+- **Curriculum Vitae**: [English](https://docs.google.com/document/d/12A-UtwRMKsUFStqQ6FazGM5CLCKdTrJR)
