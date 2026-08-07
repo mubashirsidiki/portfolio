@@ -11,7 +11,9 @@
 
 ☑️ Software Development.  <br>
 ☑️ Machine/Deep Learning.  <br> 
-☑️ Competitive ML & Programming. <br> 
+☑️ Generative AI.  <br>
+☑️ LLM Observability, Evaluation & AI Agent Tracing.  <br>
+☑️ Computer Vision.  <br>
 ☑️ Azure Data Engineering. <br> 
 ☑️  Cloud (Azure/AWS/GCP/Local), Deployment, CI/CD Pipelines. <br>
 ☑️ Workflow Automation (n8n).
