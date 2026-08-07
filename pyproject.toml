@@ -8,6 +8,7 @@ dependencies = [
     "mkdocs-material>=8.2.15",
     "neoteroi-mkdocs>=1.0.4",
     "mkdocs-dracula-theme>=1.0.5",
+    "pillow>=12.3.0",
 ]
 
 [tool.uv]

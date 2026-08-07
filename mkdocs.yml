@@ -39,12 +39,13 @@ markdown_extensions:
 
 extra_css:
   - css/neoteroi-mkdocs.css
+  - css/custom.css
 
 # Theme
 theme:
   name: dracula
   language: en
-  logo: images/about_me/my_pic_updated.jpg
+  logo: images/about_me/my_pic_updated_circle.png
   favicon: images/logo_fam.png
   features:
     - content.tabs.link
