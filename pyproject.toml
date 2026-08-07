@@ -1,13 +1,14 @@
-[tool.poetry]
-name = "docs"
+[project]
+name = "portfolio"
 version = "0.1.0"
-description = "mkdocs - courses"
-authors = ["Francisco Alfaro <francisco.alfaro.496@gmail.com>"]
-license = "MIT"
+description = "mkdocs - portfolio"
 readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mkdocs-material>=8.2.15",
+    "neoteroi-mkdocs>=1.0.4",
+    "mkdocs-dracula-theme>=1.0.5",
+]
 
-[tool.poetry.dependencies]
-python = "^3.8"
-mkdocs-material = "^8.2.15"
-neoteroi-mkdocs = "^1.0.4"
-mkdocs-dracula-theme = "^1.0.5"
+[tool.uv]
+package = false

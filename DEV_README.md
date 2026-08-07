@@ -3,7 +3,7 @@
 Start the local docs server from the repo root:
 
 ```powershell
-python dev_server.py
+uv run python dev_server.py
 ```
 
 Open the site here:
