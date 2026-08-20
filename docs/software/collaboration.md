@@ -61,7 +61,7 @@
       style="float:left; width:80px; height:80px; margin-right:10px; border-radius:50%;">
   </a>
   <span style="vertical-align:bottom">
-    &nbsp;<strong><a href="https://github.com/huggingface/speech-to-speech/pull/342">PR #342</a> | Open</strong> <br>
+    &nbsp;<strong><a href="https://github.com/huggingface/speech-to-speech/pull/342">PR #342</a> | Merged</strong> <br>
     &nbsp;📁 Repo: <a href="https://github.com/huggingface/speech-to-speech">huggingface/speech-to-speech</a><br>
     &nbsp;🎤 Introduced low-latency Supertonic TTS handler<br><br>
     &nbsp;* Integrated Supertonic TTS for fast local voice synthesis<br>
