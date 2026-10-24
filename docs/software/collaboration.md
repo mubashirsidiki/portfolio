@@ -5,7 +5,7 @@
 ### **Stack Overflow**
 
 <a href="https://stackoverflow.com/users/16115413/mubashir-ahmed-siddiqui"><img alt="Link" src="https://img.shields.io/badge/StackOverflow-Profile-orange" style="float:left; padding-right:10px" ></a>
-![Stack Overflow Reputation](https://img.shields.io/badge/Reputation-539-brightgreen)
+![Stack Overflow Reputation](https://img.shields.io/badge/Reputation-549-brightgreen)
 ![Stack Overflow Badges](https://img.shields.io/badge/Badges-19-blue)
 
 <p>
@@ -16,7 +16,7 @@
   <span style="vertical-align:bottom">
     &nbsp;<strong>📘 Profile Summary</strong> <br>
     &nbsp;🌐 <a href="https://stackoverflow.com/users/16115413/mubashir-ahmed-siddiqui">Visit Profile By Clicking Here</a><br>
-    &nbsp;📅 Member since: 4 years ago | 🏆 Reputation: 539<br>
+    &nbsp;📅 Member since: 4 years ago | 🏆 Reputation: 549<br>
     &nbsp;📊 Impact: Reached ~28,000 people<br><br>
     &nbsp; <strong>Top Tags</strong>: `python` (15 posts), `artificial-intelligence`, `llama-index`<br>
     &nbsp; <strong>Activity</strong>: 12 answers, 7 questions, 109 votes cast<br>
@@ -28,26 +28,6 @@
 
 ## <span style="color:white">GitHub</span>
 
-### **Baairon – Torlink**
-
-<a href="https://github.com/baairon/torlink"><img alt="Link" src="https://img.shields.io/badge/Baairon-Torlink-blue" style="float:left; padding-right:10px" ></a>
-![GitHub Repo stars](https://img.shields.io/github/stars/baairon/torlink?style=social)
-![GitHub Repo forks](https://img.shields.io/github/forks/baairon/torlink?style=social)
-
-<p>
-  <a href="https://github.com/baairon/torlink">
-    <img src="https://avatars.githubusercontent.com/u/97924486?v=4"
-      style="float:left; width:80px; height:80px; margin-right:10px; border-radius:50%;">
-  </a>
-  <span style="vertical-align:bottom">
-    &nbsp;<strong><a href="https://github.com/baairon/torlink/pull/118">PR #118</a> | <a href="https://github.com/baairon/torlink/pull/116">PR #116</a> | Closed</strong> <br>
-    &nbsp;📁 Repo: <a href="https://github.com/baairon/torlink">baairon/torlink</a><br>
-    &nbsp;📚 Added E-Books and Audiobooks categories + FlareSolverr support<br><br>
-    &nbsp;* Extended source scraper with new content categories<br>
-    &nbsp;* Added optional `--flaresolverr` flag for bypassing Cloudflare protection<br><br>
-  </span>
-</p>
-<hr size="30">
 
 ### **Hugging Face – Speech-to-Speech**
 
@@ -82,7 +62,7 @@
       style="float:left; width:80px; height:80px; margin-right:10px; border-radius:50%;">
   </a>
   <span style="vertical-align:bottom">
-    &nbsp;<strong><a href="https://github.com/huggingface/speech-to-speech/pull/341">PR #341</a> | Open</strong> <br>
+    &nbsp;<strong><a href="https://github.com/huggingface/speech-to-speech/pull/341">PR #341</a> | Merged</strong> <br>
     &nbsp;📁 Repo: <a href="https://github.com/huggingface/speech-to-speech">huggingface/speech-to-speech</a><br>
     &nbsp;🐱 Integrated KittenTTS backend for fast local voice synthesis<br><br>
     &nbsp;* Added KittenTTS as an alternative TTS backend<br>
@@ -155,20 +135,20 @@
 </p>
 <hr size="30">
 
-### **Alexander Q. Chen – Orb UI**
+### **exprmntl – Orb UI**
 
-<a href="https://github.com/alexanderqchen/orb-ui"><img alt="Link" src="https://img.shields.io/badge/OrbUI-LiveKitAdapter-blue" style="float:left; padding-right:10px" ></a>
-![GitHub Repo stars](https://img.shields.io/github/stars/alexanderqchen/orb-ui?style=social)
-![GitHub Repo forks](https://img.shields.io/github/forks/alexanderqchen/orb-ui?style=social)
+<a href="https://github.com/exprmntl/orb-ui"><img alt="Link" src="https://img.shields.io/badge/OrbUI-LiveKitAdapter-blue" style="float:left; padding-right:10px" ></a>
+![GitHub Repo stars](https://img.shields.io/github/stars/exprmntl/orb-ui?style=social)
+![GitHub Repo forks](https://img.shields.io/github/forks/exprmntl/orb-ui?style=social)
 
 <p>
-  <a href="https://github.com/alexanderqchen/orb-ui">
+  <a href="https://github.com/exprmntl/orb-ui">
     <img src="https://avatars.githubusercontent.com/u/12878275?v=4"
       style="float:left; width:80px; height:80px; margin-right:10px; border-radius:50%;">
   </a>
   <span style="vertical-align:bottom">
-    &nbsp;<strong><a href="https://github.com/alexanderqchen/orb-ui/pull/1">PR #1</a> | Merged</strong> <br>
-    &nbsp;📁 Repo: <a href="https://github.com/alexanderqchen/orb-ui">alexanderqchen/orb-ui</a><br>
+    &nbsp;<strong><a href="https://github.com/exprmntl/orb-ui/pull/1">PR #1</a> | Merged</strong> <br>
+    &nbsp;📁 Repo: <a href="https://github.com/exprmntl/orb-ui">exprmntl/orb-ui</a><br>
     &nbsp;🔮 Added LiveKit adapter for real-time communication<br><br>
     &nbsp;* Integrated LiveKit as a transport adapter<br>
     &nbsp;* Enabled real-time voice/video capabilities<br><br>
@@ -197,47 +177,6 @@
 </p>
 <hr size="30">
 
-### **Aymene69 – Stremio Jackett**
-
-<a href="https://github.com/aymene69/stremio-jackett"><img alt="Link" src="https://img.shields.io/badge/StremioJackett-DebridLink-blue" style="float:left; padding-right:10px" ></a>
-![GitHub Repo stars](https://img.shields.io/github/stars/aymene69/stremio-jackett?style=social)
-![GitHub Repo forks](https://img.shields.io/github/forks/aymene69/stremio-jackett?style=social)
-
-<p>
-  <a href="https://github.com/aymene69/stremio-jackett">
-    <img src="https://avatars.githubusercontent.com/u/23700462?v=4"
-      style="float:left; width:80px; height:80px; margin-right:10px; border-radius:50%;">
-  </a>
-  <span style="vertical-align:bottom">
-    &nbsp;<strong><a href="https://github.com/aymene69/stremio-jackett/pull/200">PR #200</a> | Open</strong> <br>
-    &nbsp;📁 Repo: <a href="https://github.com/aymene69/stremio-jackett">aymene69/stremio-jackett</a><br>
-    &nbsp;🔗 Added DebridLink service integration<br><br>
-    &nbsp;* Integrated DebridLink as a debrid service option<br>
-    &nbsp;* Expanded supported debrid providers<br><br>
-  </span>
-</p>
-<hr size="30">
-
-### **Arvida42 – Jackettio**
-
-<a href="https://github.com/arvida42/jackettio"><img alt="Link" src="https://img.shields.io/badge/Jackettio-TorBox-blue" style="float:left; padding-right:10px" ></a>
-![GitHub Repo stars](https://img.shields.io/github/stars/arvida42/jackettio?style=social)
-![GitHub Repo forks](https://img.shields.io/github/forks/arvida42/jackettio?style=social)
-
-<p>
-  <a href="https://github.com/arvida42/jackettio">
-    <img src="https://avatars.githubusercontent.com/u/160337259?v=4"
-      style="float:left; width:80px; height:80px; margin-right:10px; border-radius:50%;">
-  </a>
-  <span style="vertical-align:bottom">
-    &nbsp;<strong><a href="https://github.com/arvida42/jackettio/pull/53">PR #53</a> | Open</strong> <br>
-    &nbsp;📁 Repo: <a href="https://github.com/arvida42/jackettio">arvida42/jackettio</a><br>
-    &nbsp;📦 Added TorBox debrid service<br><br>
-    &nbsp;* Integrated TorBox as a new debrid provider<br>
-    &nbsp;* Extended streaming service compatibility<br><br>
-  </span>
-</p>
-<hr size="30">
 
 ### **Daily.co – Pipecat Cloud Chatbot**
 
@@ -458,4 +397,4 @@
     &nbsp;* Added `requirements.txt` for reproducible setup<br><br>
   </span>
 </p>
-<hr size="30">
+<hr size="30">
