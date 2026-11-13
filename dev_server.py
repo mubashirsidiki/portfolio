@@ -54,11 +54,11 @@ def watch_for_changes(stop_event: threading.Event) -> None:
 
 
 def main() -> int:
-    os.chdir(SITE_DIR)
-
     print("Building site...")
     if not build_site():
         return 1
+
+    os.chdir(SITE_DIR)
 
     stop_event = threading.Event()
     watcher = threading.Thread(target=watch_for_changes, args=(stop_event,), daemon=True)
