@@ -1,12 +1,12 @@
 # Behind the Build: How We Created an AI-Powered Luxury Ranch Property Advisor
 
-<h1 style="color: white;">Introduction</h1>
+<h2 style="color: white;">Introduction</h2>
 
 Imagine searching for your dream luxury ranch or property, but instead of sifting through endless listings, you’re guided by a friendly, knowledgeable AI assistant—one that understands your needs, asks the right questions, and recommends properties tailored just for you. That’s the experience we set out to create with the Henry AI SoulMachine platform.
 
 Built for real estate professionals, property seekers, and innovative agencies, this project solves the problem of impersonal, overwhelming property searches. By combining conversational AI, real-time data, and a visually engaging frontend, we deliver a unique, human-like digital advisor that makes property discovery both delightful and efficient.
 
-<h1 style="color: white;">General Overview</h1>
+<h2 style="color: white;">General Overview</h2>
 
 Henry AI SoulMachine is an end-to-end platform that:
 
@@ -24,7 +24,7 @@ Henry AI SoulMachine is an end-to-end platform that:
 - Voice and chat interface.
 - Scalable, API-driven backend.
 
-<h1 style="color: white;">Tech Stack</h1>
+<h2 style="color: white;">Tech Stack</h2>
 
 <b>Frontend:</b>  
 - Next.js (React) for fast, modern UI.
@@ -51,7 +51,7 @@ Henry AI SoulMachine is an end-to-end platform that:
 - Ngrok for secure local development and public access.
 - Vercel for frontend deployment.
 
-<h1 style="color: white;">How AI Powers the System</h1>
+<h2 style="color: white;">How AI Powers the System</h2>
 
 AI is at the heart of Henry AI SoulMachine:
 
@@ -72,7 +72,7 @@ AI is at the heart of Henry AI SoulMachine:
   - <b>Real-Time Data:</b> The AI is augmented with up-to-date property data via tool integrations.
   - <b>Seamless Handoffs:</b> The system gracefully handles off-topic queries, always steering users back to property search.
 
-<h1 style="color: white;">Technical Breakdown</h1>
+<h2 style="color: white;">Technical Breakdown</h2>
 
 <b>Database Structure:</b>  
 - The `Property` model stores all relevant details (price, type, location, amenities, images, etc.).
@@ -95,7 +95,7 @@ AI is at the heart of Henry AI SoulMachine:
 - SoulMachines SDK for best-in-class digital human experience.
 - Ngrok for secure, public development URLs.
 
-<h1 style="color: white;">User Journey Walkthrough</h1>
+<h2 style="color: white;">User Journey Walkthrough</h2>
 
 1. <b>Landing on the Platform:</b>  
    The user visits the web app and is greeted by Henry, the digital ranch specialist, via chat or voice.
@@ -121,7 +121,7 @@ AI is at the heart of Henry AI SoulMachine:
 8. <b>Seamless Experience:</b>  
    All interactions are smooth, with instant feedback and a lifelike digital human interface.
 
-<h1 style="color: white;">Text-Based Flowchart / Architecture</h1>
+<h2 style="color: white;">Text-Based Flowchart / Architecture</h2>
 
 <pre style="color: white; background: #222; padding: 1em;">
 User
@@ -152,7 +152,7 @@ Frontend updates UI (chat, map, property cards)
 User continues conversation or ends session
 </pre>
 
-<h1 style="color: white;">Conclusion</h1>
+<h2 style="color: white;">Conclusion</h2>
 
 Henry AI SoulMachine reimagines luxury property search by blending advanced AI, real-time data, and digital human interaction. The result is a platform that feels personal, engaging, and highly effective—showcasing our team’s expertise in AI, full-stack engineering, and user experience design.
 

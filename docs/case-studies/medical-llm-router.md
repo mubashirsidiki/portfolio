@@ -127,7 +127,7 @@ In simple terms, the Medical LLM Router lets users upload their medical history 
 ## Text-Based Flowchart / Architecture
 
 <br>
-<img src="../../images/projects/router-chart.png"
+<img src="../../assets/images/projects/router-chart.png" alt="Medical Query Router architecture diagram"
       style="float:center; width:2000px; height:4000px;">
 <br>
 

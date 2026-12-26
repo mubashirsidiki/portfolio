@@ -1,12 +1,12 @@
-<h2 style="color: white;">Behind the Build: How We Created an AI-Powered Media Monitoring Platform</h2>
+<h1 style="color: white;">Behind the Build: How We Created an AI-Powered Media Monitoring Platform</h1>
 
-<h3 style="color: white;">Introduction</h3>
+<h2 style="color: white;">Introduction</h2>
 
 In today’s fast-paced digital world, organizations need to stay ahead of the news cycle, track public sentiment, and respond to emerging trends in real time. Our client—a media intelligence company—needed a robust solution to automatically monitor, analyze, and summarize news content from diverse sources. The goal: empower users with actionable insights, powered by cutting-edge AI, all through a seamless web interface.
 
 What sets this project apart is its deep integration of advanced AI models for natural language processing (NLP) and sentiment analysis, combined with a modern, user-friendly dashboard. The result is a platform that not only collects and organizes vast amounts of media data, but also distills it into clear, actionable intelligence.
 
-<h3 style="color: white;">General Overview</h3>
+<h2 style="color: white;">General Overview</h2>
 
 Our platform is an end-to-end media monitoring system. It automatically scrapes news articles, analyzes their content using AI, and presents key insights to users via an intuitive dashboard. Key features include:
 
@@ -16,7 +16,7 @@ Our platform is an end-to-end media monitoring system. It automatically scrapes 
 - <b>Search & Filtering:</b> Users can search, filter, and explore news by topic, sentiment, or date.
 - <b>User Management:</b> Secure authentication and role-based access for teams.
 
-<h3 style="color: white;">Tech Stack</h3>
+<h2 style="color: white;">Tech Stack</h2>
 
 <b>Frontend:</b><br>
 - <b>Next.js</b> (React framework) for fast, interactive UIs<br>
@@ -41,7 +41,7 @@ Our platform is an end-to-end media monitoring system. It automatically scrapes 
 - <b>Custom Python modules</b> for prompt engineering and sentiment analysis<br>
 - <b>On-disk model caching</b> for efficient inference
 
-<h3 style="color: white;">How AI Powers the System</h3>
+<h2 style="color: white;">How AI Powers the System</h2>
 
 AI is at the heart of this platform, transforming raw news data into meaningful insights:
 
@@ -56,7 +56,7 @@ AI is at the heart of this platform, transforming raw news data into meaningful 
   - <b>Scalability:</b> The system supports multiple workers and can scale horizontally.
   - <b>Accuracy:</b> Continuous prompt tuning and model selection ensure high-quality outputs.
 
-<h3 style="color: white;">Technical Breakdown</h3>
+<h2 style="color: white;">Technical Breakdown</h2>
 
 <b>Database Structure:</b><br>
 - Tables for users, articles, summaries, and sentiment scores<br>
@@ -81,7 +81,7 @@ AI is at the heart of this platform, transforming raw news data into meaningful 
 - <b>Worker-based scaling</b> for high throughput<br>
 - <b>Separation of concerns</b> for maintainability and testability
 
-<h3 style="color: white;">User Journey Walkthrough</h3>
+<h2 style="color: white;">User Journey Walkthrough</h2>
 
 1. <b>User Visits Dashboard:</b><br>
    The user logs in via a secure, modern web interface.
@@ -105,7 +105,7 @@ AI is at the heart of this platform, transforming raw news data into meaningful 
 7. <b>Team Collaboration:</b><br>
    Users can share, comment, or tag articles for their team.
 
-<h3 style="color: white;">Text-Based Flowchart / Architecture</h3>
+<h2 style="color: white;">Text-Based Flowchart / Architecture</h2>
 
 <pre>
 User (Web Browser)
@@ -135,7 +135,7 @@ Frontend (Display Results)
 User (Reads, Filters, Shares)
 </pre>
 
-<h3 style="color: white;">Conclusion</h3>
+<h2 style="color: white;">Conclusion</h2>
 
 This project demonstrates how advanced AI can be seamlessly integrated into real-world products to deliver tangible value. By combining robust engineering with state-of-the-art NLP, we built a platform that empowers users to make sense of the media landscape—quickly, accurately, and intuitively.
 

@@ -4,55 +4,55 @@
 
 ### 👑 About Me
 
-::cards:: cols=5
+::cards:: cols=4
 
-- title: Presentation
-  content: Personal information
-  image: images/icons/hi.png
-  url: ./about_me/me/
+- title: Introduction
+  content: Who I am and what I do
+  image: assets/images/icons/introduction.png
+  url: about/introduction.md
 
 - title: Education
-  content: Education, Certifications
-  image: images/icons/book.png
-  url: ./about_me/education/
+  content: Degrees and certifications
+  image: assets/images/icons/education.png
+  url: about/education.md
 
 - title: Experience
-  content: Work and Tech Experience
-  image: images/icons/work.png
-  url: ./about_me/work_exp/
+  content: Industry roles and technical work
+  image: assets/images/icons/experience.png
+  url: about/experience.md
 
 
-- title: Awards and Recognitions
-  content: Honors/Awards, Volunteering
-  image: images/icons/star.png
-  url: ./about_me/awards/
+- title: Awards & Recognition
+  content: Honors and notable achievements
+  image: assets/images/icons/awards.png
+  url: about/awards.md
 
 
 ::/cards::
 
 ### ⭐ More
 
-::cards:: cols=5
+::cards:: cols=4
 
 - title: Projects
-  content: Creative and innovative personal projects
-  image: images/icons/project.png
-  url: ./software/projects/
+  content: Personal and company builds
+  image: assets/images/icons/projects.png
+  url: projects/index.md
 
 - title: Collaboration
-  content: Support open source community 
-  image: images/icons/collab.png
-  url: ./software/collaboration/
+  content: Open-source contributions and teamwork
+  image: assets/images/icons/collaboration.png
+  url: collaboration/index.md
 
-- title: Blogs (to be added soon)
-  content: My blogs on data science/analysis
-  image: images/icons/blog.png
-  url: ./blog/blogs.md/
+- title: Blog
+  content: Data science articles (coming soon)
+  image: assets/images/icons/blog.png
+  url: blog/index.md
 
-- title: Social and Community Work
-  content: About my social work
-  image: images/icons/social-services.png
-  url: ./about_me/social_work.md/
+- title: Community Work
+  content: Volunteering and social impact
+  image: assets/images/icons/community-work.png
+  url: about/community-work.md
 
 
 ::/cards::

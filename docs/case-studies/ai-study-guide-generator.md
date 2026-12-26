@@ -1,10 +1,10 @@
 # From PDF to Powerful Learning: Building the AI-Powered Study Guide Generator
 
-<h1 style="color: white;">Introduction</h1>
+<h2 style="color: white;">Introduction</h2>
 
 Imagine turning any academic PDF into a comprehensive, custom study guide—instantly. That’s the promise of the Study Guide Generator, an AI-driven platform designed for students, educators, and lifelong learners. By harnessing advanced language models and retrieval-augmented generation (RAG), this tool transforms dense academic documents into clear, structured, and actionable study materials. The result? Less time spent sifting through textbooks, and more time mastering the material.
 
-<h1 style="color: white;">General Overview</h1>
+<h2 style="color: white;">General Overview</h2>
 
 The Study Guide Generator is a web-based application that lets users upload academic PDFs and specify a topic of interest. The system then:
 
@@ -26,7 +26,7 @@ The Study Guide Generator is a web-based application that lets users upload acad
 - Teachers creating custom handouts
 - Professionals upskilling with new material
 
-<h1 style="color: white;">Tech Stack</h1>
+<h2 style="color: white;">Tech Stack</h2>
 
 **Frontend:**  
 - [Streamlit](https://streamlit.io/): Rapidly builds interactive web UIs in Python.
@@ -48,7 +48,7 @@ The Study Guide Generator is a web-based application that lets users upload acad
 - NVIDIA and OpenAI APIs: Provide embeddings and LLM completions.  
 - Retrieval-Augmented Generation (RAG): Ensures answers are grounded in the uploaded document.
 
-<h1 style="color: white;">How AI Powers the System</h1>
+<h2 style="color: white;">How AI Powers the System</h2>
 
 **AI’s Role:**  
 AI is at the heart of the Study Guide Generator. It reads, understands, and synthesizes information from academic PDFs, ensuring that every study guide is both accurate and tailored to the user’s needs.
@@ -75,7 +75,7 @@ AI is at the heart of the Study Guide Generator. It reads, understands, and synt
 - **Challenge:** Fast, repeatable processing for large documents.  
   - **Solution:** Vector store registry caches embeddings, so repeated queries on the same document are instant.
 
-<h1 style="color: white;">Technical Breakdown</h1>
+<h2 style="color: white;">Technical Breakdown</h2>
 
 **Database & Storage:**
 - Each uploaded PDF is hashed and registered.  
@@ -96,7 +96,7 @@ AI is at the heart of the Study Guide Generator. It reads, understands, and synt
 - Used LlamaIndex for seamless RAG integration.  
 - Prioritized local vector store caching for performance.
 
-<h1 style="color: white;">User Journey Walkthrough</h1>
+<h2 style="color: white;">User Journey Walkthrough</h2>
 
 1. **User uploads a PDF**  
    - The file is saved to a temporary directory.
@@ -119,11 +119,11 @@ AI is at the heart of the Study Guide Generator. It reads, understands, and synt
 10. **User downloads the final study guide**  
     - Available in Markdown or plain text.
 
-<h1 style="color: white;">Text-Based Flowchart / Architecture</h1>
+<h2 style="color: white;">Text-Based Flowchart / Architecture</h2>
 
-<img src="../../images/projects/studyguidechart.jpg"
+<img src="../../assets/images/projects/studyguidechart.jpg" alt="Study Guide Generator architecture diagram"
     style="float:center; width:3000px; height:700px;">
 
-<h1 style="color: white;">Conclusion</h1>
+<h2 style="color: white;">Conclusion</h2>
 
 The Study Guide Generator is a showcase of how modern AI can transform the learning experience. By combining robust document parsing, semantic search, and advanced language models, it delivers personalized, high-quality study materials in minutes. This project highlights our team’s expertise in AI integration, user-centric design, and scalable engineering. Looking ahead, we plan to expand support for more document types, add multi-language capabilities, and integrate with popular learning management systems—unlocking even more value for learners everywhere.
