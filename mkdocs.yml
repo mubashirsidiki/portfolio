@@ -68,7 +68,10 @@ nav:
     - ⭐ More:
       - Projects: projects/index.md
       - Case Studies:
+        - CaseVault: case-studies/case-vault.md
         - CodeBIT (2022): case-studies/codebit-speed-programming.md
+        - CodeGuardian AI: case-studies/codeguardian-ai.md
+        - Cold Outreach AI: case-studies/outreach-automation.md
         - DataQuest-I (EDA): case-studies/dataquest-fast-nuces.md
         - Diamond Art: case-studies/ai-diamond-art-platform.md
         - Drone Pilot Feedback: case-studies/ai-drone-pilot-platform.md
@@ -76,6 +79,7 @@ nav:
         - EsperWise Medical AI: case-studies/esperwise-ai-medical-conversation-platform.md
         - Financial Doc AI: case-studies/secure-financial-document-assistant.md
         - Google Slides Builder: case-studies/beacon-house-ai-platform.md
+        - Heilen Health: case-studies/heilen-health.md
         - Henry AI: case-studies/henry-ai-soulmachine.md
         - Interview Voice AI: case-studies/ai-interview-voice-analysis-platform.md
         - Math Tutor Chatbot: case-studies/ai-math-tutor-platform.md
@@ -83,14 +87,20 @@ nav:
         - Medical Chatbot: case-studies/ai-medical-chatbot.md
         - Medical MCQs: case-studies/ai-medical-mcq-test-generator.md
         - Medical Query Router: case-studies/medical-llm-router.md
+        - Medinova Health: case-studies/medinova-health.md
         - Olympic Insights: case-studies/engineering-olympic-insights.md
+        - OrythAI: case-studies/orythai.md
         - Power BI Dashboards: case-studies/power-bi-portfolio-projects.md
         - Procurement AI: case-studies/procurement-platform.md
         - Recruitment AI: case-studies/ai-recruitment-platform.md
+        - Sentence Similarity: case-studies/sentence-similarity-analysis.md
         - Silverline (Voice AI): case-studies/silverline-voice-ai.md
+        - SocialCopilot: case-studies/socialcopilot.md
         - Study Guide AI: case-studies/ai-study-guide-generator.md
-        - VeraVoice: case-studies/telephonic-ai-v3.md
+        - Urdu Nastaliq Study: case-studies/urdu-nastaliq-blind-spot.md
+        - Vera Voice: case-studies/telephonic-ai-v3.md
         - Vodio Content AI: case-studies/vodio-ai-content-platform.md
+        - Water Quality Study: case-studies/river-water-quality-analysis.md
         - WorkApply: case-studies/mind-orbi.md
       - Collaboration: collaboration/index.md
       - Blog: blog/index.md

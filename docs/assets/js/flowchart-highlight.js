@@ -22,7 +22,7 @@ function highlightFlowcharts() {
         html = html.replace(/(\([^)]+\))/g, '<span class="flow-note">$1</span>');
         // Color key architectural component names purple
         html = html.replace(
-          /\b(User(?:\s+Authentication)?|Frontend(?:\s+UI)?|Backend(?:\s+API)?|Web App|AI (?:Service|Backend|Model)|Job Scraper|Telephony(?: Gateway)?|Database|Vector Store|Cloud Storage|Monitoring Dashboard|Log Pipeline|LLM|API Request|API Response)\b/g,
+          /\b(User(?:\s+Authentication)?|Caller|Frontend(?:\s+UI)?|Backend(?:\s+API)?|Web App|Admin Dashboard|AI (?:Service|Backend|Model|Voice Agent)|Real-Time Voice Room|Post-Call Pipeline|Job Scraper|Telephony(?: Gateway)?|Database|Vector Store|Cloud Storage|Monitoring Dashboard|Log Pipeline|LLM|API Request|API Response)\b/g,
           '<span class="flow-head">$1</span>'
         );
         return html;

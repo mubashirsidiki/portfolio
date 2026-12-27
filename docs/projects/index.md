@@ -66,6 +66,22 @@
     <p>Answers health questions with context from a user's medical history by routing queries to specialized AI agents.</p>
     <a class="action-btn" href="../case-studies/medical-llm-router/">Case Study</a>
   </div>
+  <div class="proj-card">
+    <div class="proj-card-head">
+      <img src="https://cdn-icons-png.flaticon.com/512/4320/4320371.png" alt="Medinova Health Icon">
+      <div class="proj-card-title">Medinova Health</div>
+    </div>
+    <p>24/7 AI voice receptionist for medical clinics handling patient scheduling, routine questions, and urgent doctor escalations.</p>
+    <a class="action-btn" href="../case-studies/medinova-health/">Case Study</a>
+  </div>
+  <div class="proj-card">
+    <div class="proj-card-head">
+      <img src="https://cdn-icons-png.flaticon.com/512/2966/2966327.png" alt="Heilen Health Icon">
+      <div class="proj-card-title">Heilen Health</div>
+    </div>
+    <p>Automates hospital discharge letter reconciliation for nursing homes with 4-tier medication risk flags and source quotes.</p>
+    <a class="action-btn" href="../case-studies/heilen-health/">Case Study</a>
+  </div>
 </div>
 
 <div class="exp-group">Business &amp; Productivity</div>
@@ -93,6 +109,38 @@
     </div>
     <p>Takes the friction out of procurement with smart chat, automated form filling, and practical recommendations.</p>
     <a class="action-btn" href="../case-studies/procurement-platform/">Case Study</a>
+  </div>
+  <div class="proj-card">
+    <div class="proj-card-head">
+      <img src="https://cdn-icons-png.flaticon.com/512/2910/2910791.png" alt="CaseVault Icon">
+      <div class="proj-card-title">CaseVault</div>
+    </div>
+    <p>100% private AI document intelligence workstation for legal and enterprise teams with cited answers and local model routing.</p>
+    <a class="action-btn" href="../case-studies/case-vault/">Case Study</a>
+  </div>
+  <div class="proj-card">
+    <div class="proj-card-head">
+      <img src="https://cdn-icons-png.flaticon.com/512/4187/4187272.png" alt="SocialCopilot Icon">
+      <div class="proj-card-title">SocialCopilot</div>
+    </div>
+    <p>Combines competitor market intelligence with an AI content studio for multi-channel posts, video ads, and calendars.</p>
+    <a class="action-btn" href="../case-studies/socialcopilot/">Case Study</a>
+  </div>
+  <div class="proj-card">
+    <div class="proj-card-head">
+      <img src="https://cdn-icons-png.flaticon.com/512/3178/3178158.png" alt="Cold Outreach Automation Icon">
+      <div class="proj-card-title">Cold Outreach Automation</div>
+    </div>
+    <p>3-flow n8n automation discovering local businesses on Google Maps and running email, SMS, and AI voice outreach.</p>
+    <a class="action-btn" href="../case-studies/outreach-automation/">Case Study</a>
+  </div>
+  <div class="proj-card">
+    <div class="proj-card-head">
+      <img src="https://cdn-icons-png.flaticon.com/512/1055/1055644.png" alt="OrythAI Icon">
+      <div class="proj-card-title">OrythAI</div>
+    </div>
+    <p>5-step Lead Hunt platform for local SEO discovery, automated technical audits, 1-page reports, and outreach campaigns.</p>
+    <a class="action-btn" href="../case-studies/orythai/">Case Study</a>
   </div>
 </div>
 
@@ -150,16 +198,14 @@
     <p>Conversational property search powered by a digital human assistant using OpenAI GPT-4o and the SoulMachines SDK.</p>
     <a class="action-btn" href="../case-studies/henry-ai-soulmachine/">Case Study</a>
   </div>
-  <!-- Mind Orbi Platform (kept commented out)
   <div class="proj-card">
     <div class="proj-card-head">
-      <img src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png" alt="AI Multi-Platform Icon">
-      <div class="proj-card-title">Mind Orbi Platform</div>
+      <img src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png" alt="WorkApply Icon">
+      <div class="proj-card-title">WorkApply</div>
     </div>
-    <p>Combines AI-powered chat, job scraping, and user-facing applications to deliver interactive experiences.</p>
+    <p>Multi-platform AI app combining job scraping, recommendation and reranking, chat, and content analysis across web, mobile, and extension.</p>
     <a class="action-btn" href="../case-studies/mind-orbi/">Case Study</a>
   </div>
-  -->
   <div class="proj-card">
     <div class="proj-card-head">
       <img src="../assets/images/projects/financial-assistant.png" alt="Finance Assistant Icon">
@@ -170,11 +216,19 @@
   </div>
   <div class="proj-card">
     <div class="proj-card-head">
-      <img src="../assets/images/projects/veravoice.png" alt="Telephonic AI Platform Icon">
-      <div class="proj-card-title">Telephonic AI Platform</div>
+      <img src="../assets/images/projects/veravoice.png" alt="Vera Voice Icon">
+      <div class="proj-card-title">Vera Voice</div>
     </div>
-    <p>Handles phone calls with AI voice agents, backed by real-time dashboards, classification, and analytics.</p>
+    <p>Voice AI receptionist for dental clinics handling concurrent calls, live tool calling, patient memory, and human-in-the-loop escalation.</p>
     <a class="action-btn" href="../case-studies/telephonic-ai-v3/">Case Study</a>
+  </div>
+  <div class="proj-card">
+    <div class="proj-card-head">
+      <img src="https://cdn-icons-png.flaticon.com/512/2092/2092663.png" alt="CodeGuardian AI Icon">
+      <div class="proj-card-title">CodeGuardian AI</div>
+    </div>
+    <p>5-agent virtual engineering crew that scans legacy codebases, refactors outdated code, fixes flaws, and opens pull requests.</p>
+    <a class="action-btn" href="../case-studies/codeguardian-ai/">Case Study</a>
   </div>
 </div>
 
@@ -194,11 +248,27 @@
 <div class="proj-grid">
   <div class="proj-card">
     <div class="proj-card-head">
+      <img src="../assets/images/projects/urdu-nastaliq-icon.png" alt="Urdu Nastaliq Blind Spot Icon">
+      <div class="proj-card-title">Urdu Nastaliq Blind Spot (VLM)</div>
+    </div>
+    <p>Benchmarks Qwen3-VL-2B-Instruct on bilingual Pakistani menus: 98.3% English exact match vs. 1.7% Urdu Nastaliq (590× higher CER).</p>
+    <a class="action-btn" href="../case-studies/urdu-nastaliq-blind-spot/">Case Study</a>
+  </div>
+  <div class="proj-card">
+    <div class="proj-card-head">
+      <img src="../assets/images/projects/water-quality-icon.png" alt="River Water Quality Analysis Icon">
+      <div class="proj-card-title">River Water Quality Analysis</div>
+    </div>
+    <p>Statistical study of 900 paired nitrate and oxygen readings using two-way ANOVA, assumption checks, Tukey HSD, and Simpson's paradox analysis.</p>
+    <a class="action-btn" href="../case-studies/river-water-quality-analysis/">Case Study</a>
+  </div>
+  <div class="proj-card">
+    <div class="proj-card-head">
       <img src="../assets/images/projects/rotten-tomatoes.png" alt="NLP Research Icon">
       <div class="proj-card-title">Sentence Similarity Analysis</div>
     </div>
     <p>Compares Transformer and Siamese Neural Network approaches to sentence similarity using Rotten Tomatoes critic vs. audience reviews.</p>
-    <a class="action-btn" href="https://github.com/mubashirsidiki/sentence_similarity" target="_blank">View on GitHub</a>
+    <a class="action-btn" href="../case-studies/sentence-similarity-analysis/">Case Study</a>
   </div>
 </div>
 
