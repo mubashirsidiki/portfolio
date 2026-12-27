@@ -1,133 +1,59 @@
-# AI-Powered Esports Video Analytics Platform
+[← Back to Projects](../projects/index.md)
 
-<h2 style="color: white;">Introduction</h2>
+# AI Esports Video Analytics Platform
 
-In the fast-growing world of esports, analyzing gameplay videos for highlights, statistics, and player performance is both crucial and time-consuming. Our project—an AI-powered video analytics platform—was built to automate this process for tournament organizers, teams, and content creators. By leveraging advanced computer vision and AI models, we extract key moments (like "kill cams" and scoreboard data) from raw gameplay footage, making insights accessible, searchable, and actionable.
+Reviewing raw esports VODs by hand takes hours. This platform ingests gameplay footage, finds highlight moments like kill cams and scope events, reads in-game scoreboards via OCR, and surfaces the clips and stats in a dashboard for teams, tournament organizers, and content creators.
 
-<h2 style="color: white;">General Overview</h2>
+---
 
-The platform ingests raw gameplay videos, processes them through a robust AI pipeline, and delivers structured data and highlight clips. Key features include:
+## What It Does
 
-- **Automated Kill Cam Extraction:** Detects and segments highlight moments.
-- **Scoreboard OCR:** Reads and digitizes in-game scoreboard data.
-- **Video Preprocessing:** Standardizes video format, resolution, and quality for consistent AI analysis.
-- **Cloud Integration:** Stores and retrieves processed assets via AWS S3.
-- **User Dashboard:** Lets users upload videos, view results, and download highlights.
+- **Kill Cam & Scope Detection:** Uses custom-trained Ultralytics YOLO models plus edge/contour checks to locate highlight timestamps.
+- **Scoreboard OCR:** Extracts scoreboard text with Google Cloud Vision API and optionally uses OpenAI GPT models to parse, validate, or summarize the output.
+- **Video Preprocessing:** Normalizes incoming clips with FFmpeg and OpenCV (MP4, 360p, 10fps, grayscale, Canny edge detection) so inference handles inconsistent upload quality.
+- **Cloud Storage & Dashboard:** Stores raw and processed media in AWS S3 and lets users upload videos, check results, and download highlights from a React dashboard.
 
-<h2 style="color: white;">Tech Stack</h2>
+---
 
-**Frontend:**  
-- React (TypeScript) with Vite for fast, modern UI  
-- Material UI for design  
-- Redux for state management  
-- React Router for navigation
+## How It Works
 
-**Backend:**  
-- NestJS (TypeScript) REST API  
-- TypeORM for database operations  
-- AWS SDK for S3 integration  
-- Docker & Kubernetes for deployment
+1. A user uploads gameplay footage through the React (Vite + TypeScript) dashboard.
+2. NestJS saves the raw video to AWS S3 and triggers the FastAPI AI service.
+3. FastAPI standardizes the video with FFmpeg and OpenCV, then runs custom YOLO models along with `Canny` and `findContours` to find kill cams and scopes.
+4. Scoreboard frames are sent to Google Cloud Vision for OCR, with OpenAI GPT available for cleanup and validation.
+5. Processed clips and extracted data go back to S3, metadata is written via TypeORM, and the user gets notified when results are ready.
 
-**AI/ML:**  
-- FastAPI (Python) for AI microservices  
-- OpenCV, PyTorch, ONNX, OpenVINO for computer vision and inference  
-- Google Cloud Vision API for OCR  
-- OpenAI API for advanced language tasks  
-- Ultralytics YOLO for object detection
+AI processing runs as its own FastAPI service with background jobs so heavy video work stays decoupled from the NestJS API.
 
-**Infrastructure:**  
-- Docker Compose for local development  
-- Helm & Kubernetes for scalable deployment  
-- AWS S3 for media storage
+---
 
-<h2 style="color: white;">How AI Powers the System</h2>
+## Architecture
 
-AI is the heart of the platform, automating what would otherwise be hours of manual video review:
-
-- **Video Preprocessing:**  
-  - Uses FFmpeg and OpenCV to standardize video format (MP4, 360p, 10fps, grayscale, edge detection).
-- **Kill Cam & Scope Detection:**  
-  - Custom-trained YOLO models (via Ultralytics) identify and segment highlight moments.
-  - Edge detection and contour analysis (Canny, findContours) pinpoint relevant frames.
-- **Scoreboard OCR:**  
-  - Google Cloud Vision API extracts text from scoreboard images.
-  - OpenAI’s GPT models may be used to parse, validate, or summarize extracted data.
-- **Cloud Integration:**  
-  - Processed files are uploaded to AWS S3 for persistent, scalable storage.
-- **Challenges Solved:**  
-  - Handling diverse video qualities with preprocessing.
-  - Achieving high-accuracy detection with custom-trained models.
-  - Efficient, asynchronous processing using FastAPI and background jobs.
-
-<h2 style="color: white;">Technical Breakdown</h2>
-
-- **Database & Storage:**  
-  - Uses AWS S3 for storing raw and processed videos/images.
-  - Backend likely uses a relational database (via TypeORM) for metadata and user management.
-
-- **Backend Architecture:**  
-  - Microservices: AI runs as a separate FastAPI service, backend as NestJS.
-  - RESTful APIs connect frontend, backend, and AI services.
-  - Background jobs handle file uploads and post-processing.
-
-- **Key API Routes:**  
-  - `/scope/detection`: Accepts a video, returns detected highlight timestamps.
-  - `/scoreboard/extraction`: Accepts an image, returns parsed scoreboard data.
-
-- **Engineering Decisions:**  
-  - Decoupled AI and backend for scalability.
-  - Used industry-standard models (YOLO, OpenCV) and cloud APIs for reliability.
-  - Employed Docker/Kubernetes for easy deployment and scaling.
-
-<h2 style="color: white;">User Journey Walkthrough</h2>
-
-1. **Upload:**  
-   - User logs in and uploads a gameplay video via the dashboard.
-
-2. **Preprocessing:**  
-   - Frontend sends the video to the backend, which stores it in S3 and triggers the AI service.
-
-3. **AI Analysis:**  
-   - AI service preprocesses the video (resizing, grayscale, edge detection).
-   - Runs object detection to find kill cams and scopes.
-   - Extracts scoreboard frames and runs OCR.
-
-4. **Data Storage:**  
-   - Processed highlights and extracted data are saved to S3.
-   - Metadata and results are stored in the backend database.
-
-5. **Results Display:**  
-   - User receives a notification when processing is complete.
-   - Dashboard displays highlight clips, scoreboard data, and download options.
-
-<h2 style="color: white;">Text-Based Flowchart / Architecture</h2>
-
-```
+```text
 User
   ↓
-Frontend (React)
+Frontend
   ↓ (uploads video, requests results)
-Backend (NestJS API)
+Backend
   ↓ (stores file, triggers AI)
-AI Service (FastAPI)
-  → Preprocess video (OpenCV, FFmpeg)
-  → Detect highlights (YOLO, custom models)
-  → Extract scoreboard (Google Vision OCR)
-  → Summarize/validate (OpenAI API)
+AI Service
+  → Preprocess video
+  → Detect highlights
+  → Extract scoreboard
+  → Summarize/validate
   ↓
-AWS S3 (stores processed files)
+Cloud Storage (stores processed files)
   ↓
 Backend (updates DB, notifies user)
   ↓
 Frontend (displays results, allows downloads)
 ```
 
-<h2 style="color: white;">Conclusion</h2>
+---
 
-This project demonstrates our ability to blend advanced AI, scalable cloud infrastructure, and user-friendly design to solve real-world problems in esports analytics. By automating video review and data extraction, we empower users to focus on strategy and storytelling—not manual labor. Our modular, cloud-native approach means the platform can easily expand to new games, analytics, or media types.
+## Tech Stack
 
-**Future plans:**  
-- Add real-time analytics and live event support  
-- Expand AI models for new games and event types  
-- Integrate deeper insights and reporting tools
-
+- **Frontend:** React (TypeScript), Vite, Material UI, Redux, React Router
+- **Backend:** NestJS (TypeScript), TypeORM, AWS SDK (S3)
+- **AI/ML:** FastAPI (Python), OpenCV, FFmpeg, PyTorch, ONNX, OpenVINO, Ultralytics YOLO, Google Cloud Vision API, OpenAI API
+- **Infrastructure:** Docker Compose (local dev), Helm & Kubernetes, AWS S3

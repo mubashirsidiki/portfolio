@@ -1,6 +1,6 @@
 [← Back to Awards & Recognition](../about/awards.md)
 
-# CodeBIT — Speed Programming Competition (Advanced Category)
+# CodeBIT: Speed Programming Competition (Advanced Category)
 
 ## Overview
 

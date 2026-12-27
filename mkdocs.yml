@@ -41,6 +41,9 @@ extra_css:
   - assets/css/neoteroi-mkdocs.css
   - assets/css/custom.css
 
+extra_javascript:
+  - assets/js/flowchart-highlight.js
+
 # Theme
 theme:
   name: dracula
@@ -65,30 +68,30 @@ nav:
     - ⭐ More:
       - Projects: projects/index.md
       - Case Studies:
-        - AI Diamond Art Platform: case-studies/ai-diamond-art-platform.md
-        - AI Drone Pilot Platform: case-studies/ai-drone-pilot-platform.md
-        - AI Media Monitoring Platform: case-studies/ai-media-monitoring-platform.md
-        - AI Medical Chatbot: case-studies/ai-medical-chatbot.md
-        - AI Recruitment Platform: case-studies/ai-recruitment-platform.md
-        - AI Study Guide Generator: case-studies/ai-study-guide-generator.md
-        - Beacon House AI Platform: case-studies/beacon-house-ai-platform.md
-        - CodeBIT Speed Programming: case-studies/codebit-speed-programming.md
-        - DataQuest-I (FAST NUCES): case-studies/dataquest-fast-nuces.md
-        - EsperWise AI Medical Conversation Platform: case-studies/esperwise-ai-medical-conversation-platform.md
-        - Henry AI SoulMachine: case-studies/henry-ai-soulmachine.md
-        - MindOrbi: case-studies/mind-orbi.md
-        - Power BI Portfolio Projects: case-studies/power-bi-portfolio-projects.md
-        - Silverline (Voice AI): case-studies/silverline-voice-ai.md
-        - Telephonic AI V3: case-studies/telephonic-ai-v3.md
-        - Vodio AI Content Platform: case-studies/vodio-ai-content-platform.md
-        - AI-Powered Esports Video Analytics Platform: case-studies/ai-esports-video-analytics-platform.md
-        - AI-Powered Procurement Platform: case-studies/procurement-platform.md
-        - AI-Powered Medical MCQ Test Generator: case-studies/ai-medical-mcq-test-generator.md
-        - AI Math Tutor Platform: case-studies/ai-math-tutor-platform.md
-        - Secure Financial Document Assistant: case-studies/secure-financial-document-assistant.md
-        - AI-Powered Interview Voice Analysis Platform: case-studies/ai-interview-voice-analysis-platform.md
+        - CodeBIT (2022): case-studies/codebit-speed-programming.md
+        - DataQuest-I (EDA): case-studies/dataquest-fast-nuces.md
+        - Diamond Art: case-studies/ai-diamond-art-platform.md
+        - Drone Pilot Feedback: case-studies/ai-drone-pilot-platform.md
+        - Esports Analytics: case-studies/ai-esports-video-analytics-platform.md
+        - EsperWise Medical AI: case-studies/esperwise-ai-medical-conversation-platform.md
+        - Financial Doc AI: case-studies/secure-financial-document-assistant.md
+        - Google Slides Builder: case-studies/beacon-house-ai-platform.md
+        - Henry AI: case-studies/henry-ai-soulmachine.md
+        - Interview Voice AI: case-studies/ai-interview-voice-analysis-platform.md
+        - Math Tutor Chatbot: case-studies/ai-math-tutor-platform.md
+        - Media Monitoring: case-studies/ai-media-monitoring-platform.md
+        - Medical Chatbot: case-studies/ai-medical-chatbot.md
+        - Medical MCQs: case-studies/ai-medical-mcq-test-generator.md
         - Medical Query Router: case-studies/medical-llm-router.md
-        - Engineering Olympic Insights: case-studies/engineering-olympic-insights.md
+        - Olympic Insights: case-studies/engineering-olympic-insights.md
+        - Power BI Dashboards: case-studies/power-bi-portfolio-projects.md
+        - Procurement AI: case-studies/procurement-platform.md
+        - Recruitment AI: case-studies/ai-recruitment-platform.md
+        - Silverline (Voice AI): case-studies/silverline-voice-ai.md
+        - Study Guide AI: case-studies/ai-study-guide-generator.md
+        - VeraVoice: case-studies/telephonic-ai-v3.md
+        - Vodio Content AI: case-studies/vodio-ai-content-platform.md
+        - WorkApply: case-studies/mind-orbi.md
       - Collaboration: collaboration/index.md
       - Blog: blog/index.md
       - Community Work: about/community-work.md

@@ -69,3 +69,369 @@ article h4,
     background: rgba(189, 147, 249, 0.16);
     border-color: #bd93f9;
 }
+
+/* Clean modern frame for award, hackathon, and certificate images */
+.award-frame {
+    padding: 6px;
+    background: #383a4a;
+    border: 1px solid rgba(248, 248, 242, 0.22);
+    border-radius: 10px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.award-frame:hover {
+    transform: translateY(-2px);
+    border-color: rgba(189, 147, 249, 0.65);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+}
+
+/* Minimal, clean Experience page layout */
+.exp-header {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 16px;
+    margin: 1.5rem 0 1rem 0;
+}
+
+.exp-logo {
+    width: 60px;
+    height: 60px;
+    margin: 0 !important;
+    object-fit: contain;
+    background: #fff;
+    padding: 4px;
+    border-radius: 10px;
+    flex-shrink: 0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.exp-meta {
+    line-height: 1.45;
+}
+
+.exp-company {
+    font-size: 1.15rem;
+    font-weight: 700;
+}
+
+.exp-company a {
+    text-decoration: none;
+}
+
+.exp-company a:hover {
+    text-decoration: underline;
+}
+
+.exp-role {
+    color: #f8f8f2;
+    font-weight: 600;
+    font-size: 0.96rem;
+}
+
+.exp-date {
+    color: #b0b7c3;
+    font-size: 0.86rem;
+}
+
+.exp-group {
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #bd93f9;
+    margin: 1.25rem 0 0.45rem 0;
+}
+
+.exp-list {
+    margin: 0.4rem 0 0.9rem 0;
+    padding-left: 1.2rem;
+}
+
+.exp-list li {
+    margin-bottom: 0.55rem;
+    line-height: 1.6;
+}
+
+.exp-divider {
+    border: none;
+    border-top: 1px solid rgba(248, 248, 242, 0.12);
+    margin: 2.2rem 0;
+}
+
+/* Clean flex grid for Stack icons on Education page */
+.stack-grid {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px;
+    margin: 0.75rem 0 1.4rem 0;
+}
+
+.stack-grid img {
+    width: 48px;
+    height: 48px;
+    margin: 0 !important;
+    padding: 6px;
+    object-fit: contain;
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.25);
+    transition: transform 0.15s ease;
+}
+
+.stack-grid img:hover {
+    transform: translateY(-2px);
+}
+
+/* Minimal, calmer sidebar polish */
+nav.divider.drac-bg-purple-cyan {
+    width: 1px !important;
+    min-width: 1px !important;
+    background: rgba(189, 147, 249, 0.25) !important;
+}
+
+#sidebar .dot-li,
+#sidebar ul:has(.dot-li) {
+    display: none !important;
+}
+
+#sidebar .custom-menu .btn {
+    width: 34px !important;
+    height: 34px !important;
+    padding: 0 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    border-radius: 8px !important;
+    background: #383a4a !important;
+    border: 1px solid rgba(189, 147, 249, 0.35) !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25) !important;
+}
+
+#sidebar .custom-menu .btn::after,
+#sidebar .custom-menu .btn::before {
+    display: none !important;
+    content: none !important;
+}
+
+#sidebar .custom-menu .btn i,
+#sidebar .custom-menu .btn span {
+    margin: 0 !important;
+}
+
+#sidebar .drac-text-white,
+#sidebar a {
+    transition: color 0.15s ease, background 0.15s ease;
+    border-radius: 6px;
+}
+
+#sidebar a:hover {
+    color: #bd93f9 !important;
+}
+
+#sidebar a.active {
+    color: #ffffff !important;
+    font-weight: 700 !important;
+    background: rgba(189, 147, 249, 0.2) !important;
+    border-left: 3px solid #bd93f9 !important;
+    padding-left: 10px !important;
+    border-radius: 0 6px 6px 0 !important;
+}
+
+#sidebar ul li {
+    margin-bottom: 2px !important;
+}
+
+#sidebar hr {
+    border-color: rgba(248, 248, 242, 0.1) !important;
+    margin: 0.75rem 0 !important;
+}
+
+/* Subtle polish for homepage Neoteroi cards */
+.nt-card {
+    border-radius: 10px !important;
+    border: 1px solid rgba(248, 248, 242, 0.1) !important;
+    background: rgba(40, 42, 54, 0.55) !important;
+    transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease !important;
+}
+
+.nt-card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(189, 147, 249, 0.55) !important;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3) !important;
+}
+
+.nt-card .nt-card-image img {
+    margin: 0 auto !important;
+    padding: 8px;
+}
+
+/* Minimal PR status tags for Collaboration page */
+.pr-status {
+    display: inline-block;
+    padding: 1px 8px;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    margin-left: 6px;
+    vertical-align: middle;
+}
+
+.pr-merged {
+    color: #50fa7b;
+    border: 1px solid rgba(80, 250, 123, 0.45);
+    background: rgba(80, 250, 123, 0.1);
+}
+
+.pr-open {
+    color: #bd93f9;
+    border: 1px solid rgba(189, 147, 249, 0.45);
+    background: rgba(189, 147, 249, 0.1);
+}
+
+.pr-closed {
+    color: #b0b7c3;
+    border: 1px solid rgba(176, 183, 195, 0.35);
+    background: rgba(176, 183, 195, 0.08);
+}
+
+/* Hide the bright cyan "Made with Dracula Theme for MkDocs" footer strip */
+footer .drac-bg-cyan-green,
+div:has(> a.footer-text) {
+    display: none !important;
+}
+
+/* Minimal project cards for Projects page */
+.proj-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 16px;
+    margin: 0.75rem 0 2rem 0;
+}
+
+.proj-card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 18px;
+    border-radius: 10px;
+    border: 1px solid rgba(248, 248, 242, 0.1);
+    background: rgba(40, 42, 54, 0.55);
+    transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.proj-card:hover {
+    transform: translateY(-2px);
+    border-color: rgba(189, 147, 249, 0.55);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.proj-card-head {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.proj-card-head img {
+    width: 52px;
+    height: 52px;
+    margin: 0 !important;
+    padding: 4px;
+    object-fit: contain;
+    background: #fff;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.proj-card-title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #f8f8f2;
+    line-height: 1.3;
+}
+
+.proj-card p {
+    margin: 0 !important;
+    font-size: 0.9rem;
+    line-height: 1.55;
+    color: #d8dee9;
+    flex: 1;
+}
+
+.proj-card .action-btn {
+    align-self: flex-start;
+    margin-top: 2px;
+}
+
+/* Hide top navbar completely for a minimal, distraction-free layout */
+nav.navbar.drac-bg-purple {
+    display: none !important;
+}
+
+/* Compact, crisp styling for deep nested sidebar lists (Case Studies) */
+#sidebar ul ul ul li {
+    margin-bottom: 0 !important;
+}
+
+#sidebar ul ul ul li a {
+    font-size: 0.74rem !important;
+    line-height: 1.35 !important;
+    padding: 4px 6px !important;
+    color: #c5cdd9 !important;
+    display: block;
+    max-width: 100%;
+    box-sizing: border-box;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    border-radius: 5px;
+}
+
+#sidebar ul ul ul li a:hover {
+    color: #bd93f9 !important;
+    background: rgba(189, 147, 249, 0.1) !important;
+}
+
+#sidebar ul ul ul li a.active {
+    color: #ffffff !important;
+    font-weight: 700 !important;
+    background: rgba(189, 147, 249, 0.22) !important;
+    border-left: 3px solid #bd93f9 !important;
+    padding-left: 8px !important;
+    border-radius: 0 5px 5px 0 !important;
+}
+
+#sidebar ul ul ul {
+    border-left: 1px solid rgba(189, 147, 249, 0.25) !important;
+    padding-left: 4px !important;
+    margin-left: 4px !important;
+    margin-top: 4px !important;
+    margin-bottom: 6px !important;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+#sidebar ul ul li {
+    overflow: hidden;
+}
+
+/* Consistent clean styling for all case-study flowchart blocks */
+article pre,
+.highlight pre {
+    background: #1e2029 !important;
+    border: 1px solid rgba(189, 147, 249, 0.2) !important;
+    border-radius: 8px !important;
+    padding: 1rem 1.25rem !important;
+    color: #e6edf3 !important;
+    font-size: 0.86rem !important;
+    line-height: 1.55 !important;
+}
+
+.flow-arrow { color: #50fa7b; font-weight: 700; }
+.flow-node { color: #ffb86c; }
+.flow-note { color: #8be9fd; }
+.flow-head { color: #bd93f9; font-weight: 700; }

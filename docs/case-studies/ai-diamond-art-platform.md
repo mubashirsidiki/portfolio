@@ -1,165 +1,57 @@
-# From Photo to Pattern: Building an AI-Powered Diamond Art Design Platform
+[← Back to Projects](../projects/index.md)
 
-<img src="https://cdn-icons-png.flaticon.com/512/2920/2920054.png" alt="Diamond Art Icon" style="float:left; width:130px; height:130px; margin-right:20px;">
+# AI Diamond Art Design Platform
 
-## Introduction
-
-Imagine turning any photo into a beautiful, custom diamond art pattern—ready for crafting, sharing, or printing. Our project makes this possible, blending advanced AI-driven image processing with a seamless user experience. Designed for hobbyists, crafters, and creative businesses, this platform automates the complex process of converting images into bead-based or shape-based SVG patterns, complete with color mapping and edge enhancements.
-
-What sets this project apart is its smart use of AI and automation, transforming a traditionally manual, time-consuming task into a fast, accessible, and highly customizable digital service.
+Turning a photo into a diamond art pattern by hand takes a lot of tedious color matching. This backend API automates it: upload an image, pick a bead size and color count, and get back a printable SVG pattern mapped to real DMC thread and bead colors.
 
 ---
 
-## General Overview
+## What It Does
 
-At its core, the platform allows users to upload any image and receive a ready-to-use SVG pattern for diamond art. Key features include:
+- **Edge Detection:** Runs Canny edge detection via OpenCV to sharpen outlines so patterns are easier to follow.
+- **Color Quantization & DMC Mapping:** Shrinks the image palette with KMeans clustering, then maps each color to the closest real-world DMC bead/thread color using Euclidean distance in RGB space.
+- **SVG Pattern Generation:** Builds scalable, printable SVG files with color-coded rectangles, with optional bead or shape image overlays for a more realistic preview.
+- **Cloud Storage:** Saves generated outputs locally or uploads them to AWS S3 and returns a presigned download URL.
 
-- **Edge Detection:** Enhance image outlines for clearer, more defined patterns.
-- **Color Quantization & Mapping:** Reduce image colors and map them to real-world DMC thread/bead colors.
-- **SVG Pattern Generation:** Create scalable, printable SVG files with color-coded rectangles or overlaid bead/shape images.
-- **Cloud Storage Integration:** Save and share results via secure cloud links.
-- **Flexible Output:** Download files locally or access them from anywhere.
-
-**Use Cases:**  
-- DIY crafters designing custom diamond art  
-- Small businesses offering personalized kits  
-- Artists digitizing their work for new mediums
+Built for DIY crafters, small businesses selling custom kits, and artists turning their work into bead patterns.
 
 ---
 
-## Tech Stack
+## How It Works
 
-**Backend:**  
-- **Python 3.11+** — Core language  
-- **FastAPI** — High-performance API framework  
-- **Uvicorn** — ASGI server for running FastAPI  
-- **Poetry** — Dependency management
+Each request is stateless. The client uploads an image along with options like bead size, target color count, and output style (rectangles, beads, or shapes). FastAPI runs the pipeline server-side:
 
-**AI/ML & Image Processing:**  
-- **OpenCV** — Edge detection and image manipulation  
-- **scikit-learn** — Color quantization (KMeans clustering)  
-- **Pillow (PIL)** — Image loading and processing  
-- **NumPy** — Efficient numerical operations
+1. Applies OpenCV Canny edge detection if requested.
+2. Quantizes the palette with scikit-learn's `KMeans`.
+3. Maps each cluster color to the nearest DMC color using NumPy RGB distance calculations.
+4. Generates the labeled SVG using Pillow and XML, optionally overlaying bead or shape images.
+5. Writes temporary files locally, uploads to AWS S3 via background jobs, and returns the download link.
 
-**Cloud & Storage:**  
-- **AWS S3 (via boto3)** — File storage and presigned URL generation
-
-**Other:**  
-- **Pydantic** — Data validation and response schemas  
-- **Custom Logging** — For robust monitoring and debugging
+The main tradeoff was tuning palette reduction against DMC color accuracy, since arbitrary photos have to fit inside a fixed physical bead catalog. Using NumPy kept processing fast on larger uploads.
 
 ---
 
-## How AI Powers the System
+## Architecture
 
-### The Role of AI
-
-AI is at the heart of the platform’s image transformation pipeline. Here’s how:
-
-- **Color Quantization:**  
-  Using KMeans clustering (scikit-learn), the system reduces the number of colors in an image to a user-specified palette. This is crucial for translating complex images into manageable, craft-friendly patterns.
-
-- **Color Mapping:**  
-  Each quantized color is mapped to the nearest DMC thread/bead color using Euclidean distance in RGB space. This ensures the output pattern uses real, available colors.
-
-- **Edge Detection:**  
-  OpenCV’s Canny edge detection algorithm highlights important outlines, making the final pattern clearer and easier to follow.
-
-### Integration
-
-- All AI/ML operations are performed server-side, triggered by API endpoints.
-- The pipeline is modular, allowing for easy extension (e.g., adding new pattern styles or color sets).
-
-### Challenges & Solutions
-
-- **Color Accuracy:**  
-  Mapping arbitrary image colors to a limited set of DMC colors required careful tuning of the quantization and mapping algorithms.
-- **Performance:**  
-  Processing large images efficiently was solved by optimizing image loading and using NumPy for fast computations.
-- **User Flexibility:**  
-  Parameters like number of colors and bead size are user-configurable, balancing automation with creative control.
-
----
-
-## Technical Breakdown
-
-### Database & Storage
-
-- No traditional database; files are stored in AWS S3.
-- Temporary files are managed locally during processing, then uploaded or deleted as needed.
-
-### Backend Architecture
-
-- **FastAPI** serves as the main API layer.
-- Modular service structure:  
-  - image_processing.py — API endpoints  
-  - `service/` — Core logic for color quantization, edge detection, SVG generation, and overlays  
-  - `job/` — Background jobs for saving to S3  
-  - `utils/` — Logging and helper functions
-
-### Key API Endpoints
-
-- `/image/apply-edges/` — Apply edge detection to an uploaded image.
-- `/image/generate-rect-svg/` — Generate a rectangle-based SVG pattern from an image.
-- `/image/overlay-beads-on-svg/` — Overlay bead images onto an SVG pattern.
-- `/image/overlay-shapes-on-svg/` — Overlay shape images onto an SVG pattern.
-
-### Engineering Decisions
-
-- **Stateless API:** Each request is independent, making scaling and deployment easier.
-- **Cloud-first Storage:** Using S3 for output files enables easy sharing and remote access.
-- **Extensible Design:** New pattern types or color sets can be added with minimal changes.
-
----
-
-## User Journey Walkthrough
-
-1. **Upload Image:**  
-   The user uploads a photo via the web interface (or API client).
-
-2. **Choose Options:**  
-   The user selects parameters like bead size, number of colors, and output type (rectangles, beads, shapes).
-
-3. **Processing Begins:**  
-   - The backend receives the image.
-   - Edge detection is applied (if selected).
-   - The image is quantized to the chosen number of colors.
-   - Each color is mapped to the nearest DMC color.
-   - An SVG pattern is generated, with rectangles colored and labeled accordingly.
-
-4. **(Optional) Overlay:**  
-   - The user can request overlays of bead or shape images onto the SVG for a more realistic preview.
-
-5. **Save & Share:**  
-   - The result is saved locally or uploaded to AWS S3.
-   - The user receives a download link or S3 URL.
-
-6. **Download & Craft:**  
-   - The user downloads the SVG and uses it to create their diamond art masterpiece.
-
----
-
-## System Flowchart (Text-Based)
-
-```
+```text
 User
   ↓
 [Frontend Uploads Image & Options]
   ↓
-FastAPI Backend
+Backend
   ↓
 [API Endpoint Receives Request]
   ↓
 [Image Processing Pipeline]
-    → Edge Detection (OpenCV)
-    → Color Quantization (KMeans)
-    → Color Mapping to DMC (NumPy)
-    → SVG Generation (Pillow, XML)
+    → Edge Detection
+    → Color Quantization
+    → Color Mapping to DMC
+    → SVG Generation
     → (Optional) Overlay Bead/Shape Images
   ↓
 [Temporary File Storage]
   ↓
-[Save to AWS S3 or Local]
+[Save to Cloud or Local Storage]
   ↓
 [Return Download Link or S3 URL]
   ↓
@@ -168,22 +60,8 @@ User Downloads SVG Pattern
 
 ---
 
-## Conclusion
+## Tech Stack
 
-This project demonstrates how AI and modern Python frameworks can revolutionize creative workflows. By automating the transformation of images into craft-ready patterns, we’ve empowered users to bring their ideas to life with unprecedented ease and precision.
-
-**Technical highlights:**  
-- Advanced AI-driven image processing  
-- Robust, cloud-integrated backend  
-- Extensible, modular architecture
-
-**Creative impact:**  
-- Makes custom diamond art accessible to everyone  
-- Opens new possibilities for artists, crafters, and businesses
-
-**What’s next?**  
-- Adding more pattern styles (e.g., circular, mosaic)  
-- Integrating a frontend for real-time previews  
-- Expanding to other crafts (cross-stitch, pixel art)
-
----
+- **Backend:** Python 3.11+, FastAPI, Uvicorn, Poetry, Pydantic, custom logging
+- **Image Processing & ML:** OpenCV, scikit-learn (KMeans), Pillow (PIL), NumPy
+- **Storage:** AWS S3 (via `boto3` with presigned URLs)

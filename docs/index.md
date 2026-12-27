@@ -1,8 +1,12 @@
-# Personal Portfolio
+# Hi, I'm Mubashir
 
-### Hi 👋 My name is Mubashir Ahmed Siddiqui
+<p style="font-size:1.05rem; color:#d8dee9; margin:0.25rem 0 1rem 0; max-width:680px; line-height:1.6;">
+  AI &amp; Software Engineer building LLM, voice, and computer vision products from rough idea to production, with a focus on keeping costs predictable and knowing what actually happens under the hood.
+</p>
 
-### 👑 About Me
+<hr class="exp-divider" style="margin:1.5rem 0;">
+
+<div class="exp-group">About Me</div>
 
 ::cards:: cols=4
 
@@ -21,16 +25,14 @@
   image: assets/images/icons/experience.png
   url: about/experience.md
 
-
 - title: Awards & Recognition
   content: Honors and notable achievements
   image: assets/images/icons/awards.png
   url: about/awards.md
 
-
 ::/cards::
 
-### ⭐ More
+<div class="exp-group" style="margin-top:2rem;">More</div>
 
 ::cards:: cols=4
 
@@ -53,6 +55,5 @@
   content: Volunteering and social impact
   image: assets/images/icons/community-work.png
   url: about/community-work.md
-
 
 ::/cards::

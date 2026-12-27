@@ -1,14 +1,14 @@
 [← Back to Awards & Recognition](../about/awards.md)
 
-# DataQuest-I — Market Securities EDA
+# DataQuest-I: Market Securities EDA
 
 <p style="text-align:center;">
-  <img src="../../assets/images/awards/dataquest-fast-cover.jpg" alt="Market Securities Dataset cover" style="max-width:100%; height:auto;">
+  <img src="../../assets/images/awards/dataquest-fast-cover.jpg" alt="Market Securities Dataset cover" class="award-frame" style="width:600px; max-width:100%; height:auto; margin:8px auto;">
 </p>
 
 ## What It Was About
 
-An exploratory data analysis project on the **Market Securities Dataset (`MSD.csv`)** — **29,407 rows × 20 columns** of equity and security master data covering tickers, exchanges, countries, currencies, security types, industry classifications, and split history.
+An exploratory data analysis project on the **Market Securities Dataset (`MSD.csv`)** - **29,407 rows × 20 columns** of equity and security master data covering tickers, exchanges, countries, currencies, security types, industry classifications, and split history.
 
 Built with **Ashar Nadeem** representing **UBIT** for **DataQuest-I** (FAST Data Science Society).
 
@@ -16,10 +16,10 @@ Built with **Ashar Nadeem** representing **UBIT** for **DataQuest-I** (FAST Data
 
 ## What We Explored
 
-- **Data quality & schema** — Inspected dimensions, types (only `MSD_INDUSTRY_SUBGROUP_NUM` came in as float), unique IDs (`MSD_AUTO_ID`), and properly treated `"N.A."` strings as nulls.
-- **Distributions & normality** — Checked numeric features with histograms, KDE plots, and Q-Q plots, confirming non-Gaussian distributions with noticeable skew/outliers.
-- **Categorical breakdowns** — Mapped concentration across currencies, security types, exchanges, countries, and industries.
-- **Time-series check** — Discovered every record shared the exact same snapshot timestamp (`June 3, 2019 · 06:43:32 PM`), meaning time-series analysis wasn't applicable here.
+- **Data quality & schema**: Inspected dimensions, types (only `MSD_INDUSTRY_SUBGROUP_NUM` came in as float), unique IDs (`MSD_AUTO_ID`), and properly treated `"N.A."` strings as nulls.
+- **Distributions & normality**: Checked numeric features with histograms, KDE plots, and Q-Q plots, confirming non-Gaussian distributions with noticeable skew/outliers.
+- **Categorical breakdowns**: Mapped concentration across currencies, security types, exchanges, countries, and industries.
+- **Time-series check**: Discovered every record shared the exact same snapshot timestamp (`June 3, 2019 · 06:43:32 PM`), meaning time-series analysis wasn't applicable here.
 
 ---
 

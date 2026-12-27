@@ -1,167 +1,125 @@
+[← Back to Home](../index.md)
+
 # Experience
 
-### Work Experience
+*A quick, honest look at what I've actually built, shipped, and learned across startups, cloud consulting, and teaching.*
 
-<p>
-<img src="../../assets/images/about/orgs/mindorbi.jpg" alt="MindOrbi logo"
-style="float:left; width:80px; height:80px;">
-<span style="vertical-align:bottom">
-&nbsp; <a href="https://mindorbi.com/" target="_blank">MindOrbi</a> <br>
-&nbsp; <strong>AI Product Engineer</strong> <br>
-<!-- &nbsp; <em>Remote, Part-time, United States</em> <br> -->
-<!-- &nbsp; <em>AI platform for job discovery, interview automation, and personalized career support</em> <br> -->
-&nbsp; Oct 2025 - Present
-</span>
-</p>
+## Work Experience
 
-**Key Responsibilities:**
-<br>
+<div class="exp-header">
+  <img class="exp-logo" src="../../assets/images/about/orgs/mindorbi.jpg" alt="MindOrbi logo">
+  <div class="exp-meta">
+    <div class="exp-company"><a href="https://www.linkedin.com/company/mindorbi/posts/" target="_blank">MindOrbi</a></div>
+    <div class="exp-role">AI Product Engineer</div>
+    <div class="exp-date">Oct 2025 - Present</div>
+  </div>
+</div>
 
-• **AI Product Leadership**: Led two AI products, MindOrbi and Vera Voice, spanning interview automation, job discovery, recommendation systems, and voice-based workflows
+<ul class="exp-list">
+  <li><strong>AI Product Leadership</strong>: I've led three AI products here, WorkApply, Vera Voice, and an AI Tennis Analysis platform, covering job discovery, voice automation, recommendations, and sports computer vision.</li>
+</ul>
 
-###### MindOrbi
+<div class="exp-group">Across All Three Products</div>
+<ul class="exp-list">
+  <li><strong>Observability, Evals &amp; Cost Tracking</strong>: Used Opik for LLM tracing and evaluation across all three products. For cost tracking, I built custom endpoints backed by a database and a simple monitoring dashboard so we always knew what every call cost.</li>
+</ul>
 
-• **Job Intelligence Pipeline**: Built the job ingestion workflow that scraped listings, stored them in the database, and used an LLM to enrich raw postings with structured fields that were difficult to extract reliably with simple rules
+<div class="exp-group">WorkApply</div>
+<ul class="exp-list">
+  <li><strong>Job Intelligence Pipeline</strong>: Built the pipeline that scraped job listings, saved them to the database, and used an LLM to pull out structured fields that simple regex or rule-based parsing kept getting wrong.</li>
+  <li><strong>Custom Model Training &amp; Self-Hosting</strong>: Once API bills and rate limits started hurting, we trained our own custom model using data from stronger existing models and hosted it on a remote server. Saved real money and got rid of rate-limit headaches.</li>
+  <li><strong>Recommendation &amp; Reranking</strong>: Built the personalized recommendation flow from onboarding and resume data: vector-based semantic retrieval first, then reranking with embeddings and similarity scoring so results felt genuinely relevant, not just keyword matches.</li>
+</ul>
 
-• **Recommendation & Reranking**: Designed the user-specific recommendation engine from onboarding and resume signals, using semantic retrieval with pgvector first and then reranking the filtered results with embeddings and PostgreSQL cosine distance to improve relevance beyond hard filters
+<div class="exp-group">Vera Voice</div>
+<ul class="exp-list">
+  <li><strong>Voice Intake Automation</strong>: Built a Twilio and LiveKit voice assistant for dental clinics that handled multiple inbound calls at the same time.</li>
+  <li><strong>Real-Time Tool Calling &amp; Caller Memory</strong>: Wired up live tool calling so the agent could fetch real-time data, route workflows, and even end calls on its own, while remembering patient history from past calls.</li>
+  <li><strong>Call Classification &amp; Human-in-the-Loop Escalation</strong>: Logged every call into a structured table (patient name, department, category, spam flag, duration, booking date, summary, and full transcript) and flagged edge cases on the dashboard so a human rep could call the patient back.</li>
+</ul>
 
-###### Vera Voice
+<div class="exp-group">AI Tennis Analysis &amp; Tactical Tracking</div>
+<ul class="exp-list">
+  <li><strong>End-to-End Computer Vision Pipeline</strong>: Built a streaming analytics pipeline for broadcast footage using YOLO for player tracking, TrackNet V2 and fine-tuned YOLO for the ball, 14-keypoint court pose estimation, and a CatBoost model for bounce detection.</li>
+  <li><strong>Player Re-ID &amp; 2D Court Projection</strong>: Added SigLIP 2 appearance embeddings so players stay tracked through side switches, plus homography-based 2D Mini-Court projection and Savitzky-Golay smoothing to keep trajectories clean over full rallies.</li>
+  <li><strong>Tactical Analytics &amp; Broadcast Overlays</strong>: Wrote a geometric rule engine for serve precision, depth zones, and lateral targets, automatically outputting annotated match videos, shot charts, speed stats, and CSV/JSON event logs.</li>
+</ul>
 
-• **Voice Intake Automation**: Built a Twilio and LiveKit-based voice assistant for dental practices that handled concurrent inbound calls
+<hr class="exp-divider">
 
-• **Call Classification & Tool Control**: Classified calls into structured fields so the system could route and process them reliably, while using tool calling for dynamic call control, routing, and workflow handling during live conversations
+<div class="exp-header">
+  <img class="exp-logo" src="../../assets/images/about/orgs/mazikglobal.png" alt="Mazik Global logo">
+  <div class="exp-meta">
+    <div class="exp-company"><a href="https://quisitive.com/" target="_blank">Mazik Global (a Quisitive company)</a></div>
+    <div class="exp-role">Senior Solutions Engineer</div>
+    <div class="exp-date">Jan 2025 - Oct 2025 · Microsoft Partner specializing in Azure cloud solutions</div>
+  </div>
+</div>
 
-<hr size="30">
+<ul class="exp-list">
+  <li><strong>API Development &amp; Microservices</strong>: Built scalable backend APIs and microservices on Microsoft Azure for client web and cloud apps.</li>
+  <li><strong>Azure AI Integration</strong>: Shipped AI workflows using Azure AI Foundry, OpenAI models, AI Search, Document Intelligence, Language Service, and Video Indexer.</li>
+  <li><strong>Infrastructure as Code &amp; CI/CD</strong>: Automated cloud setup and one-click deployments across Dev, UAT, and Production with Terraform, Bicep, and GitHub Actions (Web Apps and Function Apps). Saved the team from repeating painful manual setups.</li>
+  <li><strong>Data Engineering (Microsoft Fabric)</strong>: Built a Medallion architecture pipeline on OneLake using dynamic Fabric Data Factory ETL, PySpark transformations, dimensional modeling, Delta Parquet tables with shortcuts, API ingestion, and CI/CD for data workflows.</li>
+  <li><strong>Observability, Evals &amp; Cost Tracking</strong>: Kept an eye on production health, LLM quality, and spend using Azure Monitor, Application Insights, Azure AI Foundry (tracing &amp; evaluation), and Azure Cost Management, plus per-call cost tracking so there were no surprise bills.</li>
+</ul>
 
-<p>
-<img src="../../assets/images/about/orgs/mazikglobal.png" alt="Mazik Global logo"
-style="float:left; width:80px; height:80px;">
-<span style="vertical-align:bottom">
-&nbsp; <a href="https://quisitive.com/" target="_blank">Mazik Global (a Quisitive company)</a> <br>
-&nbsp; <em>Microsoft Partner specializing in Azure cloud solutions</em> <br>
-&nbsp; <strong>Senior Solutions Engineer</strong> <br>
-&nbsp; Jan 2025 –  Oct 2025
-</span>
-</p>
+<hr class="exp-divider">
 
-**Key Responsibilities:**
-<br>
+<div class="exp-header">
+  <img class="exp-logo" src="../../assets/images/about/orgs/seedinov.png" alt="Seedinov logo">
+  <div class="exp-meta">
+    <div class="exp-company"><a href="https://www.seedinov.com/" target="_blank">Seedinov</a></div>
+    <div class="exp-role">Lead AI/ML Engineer (2024 - 2025) · AI/ML Engineer (2023 - 2024)</div>
+  </div>
+</div>
 
-• **API Development & Microservices**: Designed and developed scalable APIs and microservices architecture on Microsoft Azure platform
+<ul class="exp-list">
+  <li><strong>AI Research &amp; Development</strong>: Took AI projects from rough research ideas through architecture tuning all the way into production.</li>
+  <li><strong>Team Leadership</strong>: Grew into leading a team of AI developers across multiple client builds, reviewing code, unblocking issues, and owning delivery.</li>
+  <li><strong>Computer Vision</strong>: Built custom object detection and image processing pipelines with OpenCV, YOLO, and Ultralytics.</li>
+  <li><strong>Generative AI</strong>: Worked with both closed-source models (OpenAI, Claude, Gemini APIs) and open-source local models (Llama, DeepSeek), ran fine-tuning and custom training jobs, and built DreamBooth image generation flows.</li>
+  <li><strong>Backend &amp; APIs</strong>: Shipped REST APIs and microservices for web and mobile apps, covering database optimization, ORMs, auth, DTOs, Redis/FastAPI state management, rate limiting, and security basics.</li>
+  <li><strong>Workflow Automation</strong>: Built n8n flows to kill repetitive manual coordination inside the team.</li>
+  <li><strong>Cloud &amp; Deployment</strong>: Handled AWS (EC2, S3), Nginx reverse proxies, and Docker deployments.</li>
+  <li><strong>Observability, Evals &amp; Cost Tracking</strong>: Built lightweight monitoring endpoints, hooked up Grafana/Loki and LangSmith for LLM evals and debugging, and wrote custom per-call cost tracking across client projects.</li>
+</ul>
 
-• **AI/ML Integration**: Implemented comprehensive AI solutions using Azure's AI stack including:
-  - Azure Foundry and Azure AI Services
-  - Azure Video Indexer and Azure Language Service
-  - Azure AI Search and Azure OpenAI Foundry Models
-  - Azure AI Document Intelligence
+<hr class="exp-divider">
 
-• **Infrastructure as Code (IaC)**: Led deployment automation using both Terraform and Bicep, significantly reducing manual deployment time
+## Teaching Experience
 
-• **DevOps & CI/CD**: Architected and implemented GitHub Actions pipelines for automated deployments to Web Apps and Function Apps across multiple environments (Dev, UAT, Production)
+<div class="exp-header">
+  <img class="exp-logo" src="../../assets/images/about/orgs/techmazone.png" alt="TechmaZone logo">
+  <div class="exp-meta">
+    <div class="exp-company"><a href="https://www.techmazone.com/" target="_blank">TechmaZone</a></div>
+    <div class="exp-role">Data Science Trainer</div>
+    <div class="exp-date">2022 - 2023</div>
+  </div>
+</div>
 
-• **Process Optimization**: Developed one-click deployment solutions that eliminated manual processes, saving significant developer time and enabling seamless resource creation across preferred environments
+<ul class="exp-list">
+  <li><strong>Student-to-Instructor Journey</strong>: Actually started here as a student taking a 1-year course. Based on how I performed, I moved up to checking assignments with the lead teacher, then teaching assistant, and eventually main instructor for beginner to mid-level cohorts.</li>
+  <li><strong>Curriculum &amp; Delivery</strong>: Designed and taught the "Applied Data Science with Python" program covering Python, databases, data analysis, exploratory data analysis (EDA), data visualization, and data science.</li>
+  <li><strong>Hands-On Practice</strong>: Focused on practical classes, assignments, and real feedback so students learned by building instead of just memorizing slides.</li>
+  <li><strong>Mentorship &amp; Recognition</strong>: Ran doubt-clearing sessions and career chats, and ended up winning Best Data Science Trainer of the Year.</li>
+</ul>
 
-• **Data Engineering**: Executed comprehensive Microsoft Fabric Data Engineering project featuring:
-  - OneLake and Medallion architecture implementation
-  - Fabric Data Factory with dynamic ETL pipelines
-  - PySpark for big data transformation and dimensional modeling
-  - Delta Parquet tables with data virtualization using shortcuts
-  - Cross-database queries and API data integration
-  - CI/CD deployment pipelines for data workflows
+<hr class="exp-divider">
 
-<hr size="30">
+## Leadership &amp; Professional Development Fellowship
 
-<p>
-<img src="../../assets/images/about/orgs/seedinov.png" alt="Seedinov logo"
-style="float:left; width:65px; height:65px;">
-<span style="vertical-align:bottom">
-&nbsp; <a href="https://www.seedinov.com/" target="_blank">Seedinov</a> <br>
-&nbsp; <strong>Lead AI/ML Engineer</strong> <br>
-&nbsp; 2023 – 2025
-</span>
-</p>
+<div class="exp-header">
+  <img class="exp-logo" src="../../assets/images/community-work/amal-academy-logo.jpg" alt="Amal Academy logo">
+  <div class="exp-meta">
+    <div class="exp-company"><a href="https://www.amalacademy.org/" target="_blank">Amal Academy</a></div>
+    <div class="exp-role">Career-Prep Fellow</div>
+    <div class="exp-date">July 2022 - October 2022</div>
+  </div>
+</div>
 
-**Key Responsibilities:**
-<br>
-
-• **AI Research & Development**: Spearheaded AI initiatives from research and solution design to architecture optimization and production deployment
-
-• **Team Leadership**: Supervised a team of AI developers, delivering high-impact solutions and conducting performance optimizations across multiple client projects
-
-• **Computer Vision Solutions**: Developed advanced computer vision applications using:
-  - OpenCV, YOLO, and Ultralytics frameworks
-  - Custom object detection and image processing pipelines
-
-• **Generative AI Implementation**: Built comprehensive GenAI solutions including:
-  - LLM integration (OpenAI, Claude, Gemini) via APIs and local models (Llama, DeepSeek)
-  - Model fine-tuning and custom training pipelines
-  - Image generation using DreamBooth techniques
-
-• **Backend Architecture**: Designed and developed robust API endpoints and microservices for mobile and web applications, featuring:
-  - Database optimization and ORM implementation
-  - Authentication systems and DTO management
-  - Project flow management with Redis/FastAPI state management
-  - Rate limiting and security implementations
-
-• **No-Code / Low-Code Automation**: Built n8n-based automation flows to streamline internal processes and reduce repetitive manual coordination
-
-• **Cloud Operations**: Managed AWS infrastructure including EC2 deployments, S3 storage solutions, and Docker containerization
-
-
-<hr size="30">
-
-### Teaching Experience
-
-<p>
-<img src="../../assets/images/about/orgs/techmazone.png" alt="TechmaZone logo"
-style="float:left; width:100px; height:80px;">
-<span style="vertical-align:bottom">
-&nbsp; <a href="https://www.techmazone.com/" target="_blank">TechmaZone</a> <br>
-&nbsp; <strong>Data Science Trainer</strong> <br>
-<!-- &nbsp; Karachi, Pakistan <br> -->
-&nbsp; 2022 - 2023
-</span>
-</p>
-
-**Key Responsibilities:**
-<br>
-
-• **Curriculum Development**: Designed and delivered comprehensive "Applied Data Science with Python" program covering Python programming, data analysis, data science, and machine learning
-
-• **Educational Excellence**: Conducted engaging lectures, created regular assessments and assignments, and provided detailed assignment reviews
-
-• **Student Mentorship**: Led doubt-clearing sessions and provided career consultation to students on job acquisition strategies
-
-• **Performance Recognition**: Awarded "Best Data Science Trainer" for exceptional teaching performance and student outcomes
-
-• **Academic Leadership**: Maintained high student engagement and success rates through innovative teaching methodologies and personalized guidance
-
-<hr size="30">
-
-### Leadership & Professional Development Fellowship
-
-<p>
-<img src="../../assets/images/community-work/amal-academy-logo.jpg" alt="Amal Academy logo"
-style="float:left; width:80px; height:75px;">
-<span style="vertical-align:bottom">
-&nbsp; <a href="https://www.amalacademy.org/" target="_blank">Amal Academy</a> <br>
-&nbsp; <strong>Career-Prep Fellow</strong> <br>
-<!-- &nbsp; Karachi, Pakistan <br> -->
-&nbsp; July 2022 - October 2022
-</span>
-</p>
-
-**Key Responsibilities:**
-<br>
-
-• **Fellowship Selection**: Selected from 5,200+ applicants for a competitive fellowship founded by Stanford MBA graduates Benje Williams and Kunal Chawla, supported by Stanford University, UNDP, and PepsiCo
-
-• **Professional Development**: Completed 150+ hours of intensive training in communication, leadership, career readiness, and entrepreneurial thinking
-
-• **Skill Development**: Gained practical skills through mock interviews, group presentations, networking, and scenario-based projects
-
-• **Collaborative Learning**: Collaborated with a diverse cohort of fellows from across Pakistan in an immersive and interactive learning environment
-
-• **Community Impact**: Led a final capstone social work project in the slums of Karachi in partnership with the Imtiaz Naqvi Foundation: conducted educational sessions and fun activities for underprivileged children, distributing stationery (coloring books, notebooks), and snacks to engage and support their learning experience.
-
-<hr size="30">
+<ul class="exp-list">
+  <li><strong>Selection &amp; Training</strong>: Got picked out of 5,200+ applicants for a fellowship founded by Stanford MBA grads Benje Williams and Kunal Chawla (backed by Stanford University, UNDP, and PepsiCo), finishing 150+ hours of training in communication, leadership, and career readiness.</li>
+  <li><strong>Practical Projects</strong>: Practiced interviewing, pitching, and networking through mock interviews, group presentations, and real-world scenarios with fellows from all over Pakistan.</li>
+  <li><strong>Community Capstone</strong>: Led a social action project in underserved communities in Karachi with the Imtiaz Naqvi Foundation, running interactive learning sessions and handing out stationery kits and snacks to over 50 kids.</li>
+</ul>
