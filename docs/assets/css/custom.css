@@ -237,6 +237,7 @@ nav.divider.drac-bg-purple-cyan {
     background: rgba(189, 147, 249, 0.2) !important;
     border-left: 3px solid #bd93f9 !important;
     padding-left: 10px !important;
+    padding-right: 14px !important;
     border-radius: 0 6px 6px 0 !important;
 }
 
@@ -402,6 +403,7 @@ nav.navbar.drac-bg-purple {
     background: rgba(189, 147, 249, 0.22) !important;
     border-left: 3px solid #bd93f9 !important;
     padding-left: 8px !important;
+    padding-right: 10px !important;
     border-radius: 0 5px 5px 0 !important;
 }
 
