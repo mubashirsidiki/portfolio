@@ -21,7 +21,7 @@
 
 <div class="exp-group">Across All Three Products</div>
 <ul class="exp-list">
-  <li><strong>Observability, Evals &amp; Cost Tracking</strong>: Used Opik for LLM tracing and evaluation across all three products. For cost tracking, I built custom endpoints backed by a database and a simple monitoring dashboard so we always knew what every call cost.</li>
+  <li><strong>Observability, Evals &amp; Cost Tracking</strong>: Used Opik for LLM tracing and evaluation alongside <a href="https://github.com/promptfoo/promptfoo" target="_blank">Promptfoo</a> for automated LLM evals and red teaming across all three products. For cost tracking, I built custom endpoints backed by a database and a simple monitoring dashboard so we always knew what every call cost.</li>
 </ul>
 
 <div class="exp-group">WorkApply</div>
@@ -82,7 +82,7 @@
   <li><strong>Backend &amp; APIs</strong>: Shipped REST APIs and microservices for web and mobile apps, covering database optimization, ORMs, auth, DTOs, Redis/FastAPI state management, rate limiting, and security basics.</li>
   <li><strong>Workflow Automation</strong>: Built n8n flows to kill repetitive manual coordination inside the team.</li>
   <li><strong>Cloud &amp; Deployment</strong>: Handled AWS (EC2, S3), Nginx reverse proxies, and Docker deployments.</li>
-  <li><strong>Observability, Evals &amp; Cost Tracking</strong>: Built lightweight monitoring endpoints, hooked up Grafana/Loki and LangSmith for LLM evals and debugging, and wrote custom per-call cost tracking across client projects.</li>
+  <li><strong>Observability, Evals &amp; Cost Tracking</strong>: Built lightweight monitoring endpoints, hooked up Grafana/Loki, LangSmith, and <a href="https://github.com/promptfoo/promptfoo" target="_blank">Promptfoo</a> (for automated LLM evals and red teaming), and wrote custom per-call cost tracking across client projects.</li>
 </ul>
 
 <hr class="exp-divider">
