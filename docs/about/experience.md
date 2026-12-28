@@ -22,6 +22,7 @@
 <div class="exp-group">Across All Three Products</div>
 <ul class="exp-list">
   <li><strong>Observability, Evals &amp; Cost Tracking</strong>: Used Opik for LLM tracing and evaluation alongside <a href="https://github.com/promptfoo/promptfoo" target="_blank">Promptfoo</a> for automated LLM evals and red teaming across all three products. For cost tracking, I built custom endpoints backed by a database and a simple monitoring dashboard so we always knew what every call cost.</li>
+  <li><strong>Log Monitoring</strong>: Initially set up monitoring and traceability with Grafana and Loki, later moving to Dozzle for simpler live container log viewing and operational visibility.</li>
 </ul>
 
 <div class="exp-group">WorkApply</div>
@@ -51,7 +52,7 @@
   <img class="exp-logo" src="../../assets/images/about/orgs/mazikglobal.png" alt="Mazik Global logo">
   <div class="exp-meta">
     <div class="exp-company"><a href="https://quisitive.com/" target="_blank">Mazik Global (a Quisitive company)</a></div>
-    <div class="exp-role">Senior Solutions Engineer</div>
+    <div class="exp-role">Senior Solution Engineer</div>
     <div class="exp-date">Jan 2025 - Oct 2025 · Microsoft Partner specializing in Azure cloud solutions</div>
   </div>
 </div>
@@ -69,7 +70,7 @@
 <div class="exp-header">
   <img class="exp-logo" src="../../assets/images/about/orgs/seedinov.png" alt="Seedinov logo">
   <div class="exp-meta">
-    <div class="exp-company"><a href="https://www.seedinov.com/" target="_blank">Seedinov</a></div>
+    <div class="exp-company"><a href="https://www.seedinov.com/" target="_blank">SeedInov</a></div>
     <div class="exp-role">Lead AI/ML Engineer (2024 - 2025) · AI/ML Engineer (2023 - 2024)</div>
   </div>
 </div>

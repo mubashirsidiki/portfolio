@@ -42,6 +42,6 @@ Hey, I'm Mubashir. I like taking messy AI ideas and turning them into clean, rel
 
 <div class="action-links" style="margin-left:0;">
   <a class="action-btn" href="mailto:mubashirsidiki@gmail.com">mubashirsidiki@gmail.com</a>
-  <a class="action-btn" href="https://docs.google.com/document/d/12A-UtwRMKsUFStqQ6FazGM5CLCKdTrJR" target="_blank">View CV</a>
+  <a class="action-btn" href="https://docs.google.com/document/d/11aI3wMwle6b5ucvMULuq34SX9UumM7WN/edit" target="_blank">View CV</a>
   <a class="action-btn" href="https://mubashirsidiki.github.io/portfolio/" target="_blank">Portfolio</a>
 </div>
