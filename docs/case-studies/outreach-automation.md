@@ -5,7 +5,7 @@
 An automated local lead generation and multi-channel outreach engine built with three decoupled **n8n** workflows. It discovers local businesses on Google Maps, enriches verified owner contacts from their websites, and runs personalized email, SMS, and conversational AI voice call follow-ups with live status tracking.
 
 <p style="text-align:center;">
-  <img src="https://pub-592b63f1aa3141a791c3816d156128bb.r2.dev/case-studies/outreach-automation-main-preview.png" alt="Cold Outreach Automation preview" class="award-frame" style="width:600px; max-width:100%; height:auto; margin:8px auto;">
+  <img src="https://pub-592b63f1aa3141a791c3816d156128bb.r2.dev/case-studies/outreach-automation-main-preview.png" alt="Cold Outreach Automation preview" class="award-frame banner-frame">
 </p>
 
 ---

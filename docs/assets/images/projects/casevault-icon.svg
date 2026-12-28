@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="cv-title cv-desc">
+  <title id="cv-title">CaseVault Logo</title>
+  <desc id="cv-desc">Minimal royal blue, slate, and teal geometric vault C mark enclosing a document keyhole for CaseVault.</desc>
+  <style>
+    .bg { fill: #ffffff; }
+    .frame { fill: #1e293b; }
+    .accent { fill: #0d9488; }
+    .page { fill: #4f46e5; }
+    .cutout { fill: #ffffff; }
+  </style>
+  <rect class="bg" width="128" height="128" rx="28"/>
+  <!-- Outer geometric vault square -->
+  <rect class="frame" x="18" y="18" width="92" height="92" rx="22"/>
+  <!-- Inner crisp white vault ring -->
+  <rect class="cutout" x="34" y="34" width="60" height="60" rx="14"/>
+  <!-- Layered document block + teal keyhole bar -->
+  <rect class="page" x="44" y="42" width="40" height="44" rx="6"/>
+  <circle class="cutout" cx="64" cy="59" r="7"/>
+  <rect class="cutout" x="60.5" y="64" width="7" height="12" rx="3.5"/>
+  <!-- Privacy lock accent bar on top-right corner -->
+  <rect class="accent" x="78" y="18" width="32" height="32" rx="10" stroke="#ffffff" stroke-width="5"/>
+</svg>

@@ -3,7 +3,7 @@
 # DataQuest-I: Market Securities EDA
 
 <p style="text-align:center;">
-  <img src="../../assets/images/awards/dataquest-fast-cover.jpg" alt="Market Securities Dataset cover" class="award-frame" style="width:600px; max-width:100%; height:auto; margin:8px auto;">
+  <img src="../../assets/images/awards/dataquest-fast-cover.jpg" alt="Market Securities Dataset cover" class="award-frame banner-frame">
 </p>
 
 ## What It Was About

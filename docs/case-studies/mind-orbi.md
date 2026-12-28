@@ -4,6 +4,10 @@
 
 An AI-powered job discovery and application platform built at MindOrbi. It scrapes raw job listings, enriches them with structured fields using LLMs (and a custom self-hosted model to keep costs and rate limits down), and ranks jobs for each user based on their onboarding profile and resume.
 
+<p style="text-align:center;">
+  <img src="../../assets/images/projects/workapply-banner.svg" alt="WorkApply architecture banner" class="award-frame banner-frame">
+</p>
+
 ---
 
 ## What It Does

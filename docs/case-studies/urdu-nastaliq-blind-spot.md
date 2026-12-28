@@ -5,7 +5,7 @@
 A systematic evaluation of **Qwen3-VL-2B-Instruct** on real bilingual Pakistani restaurant menus (English side by side with Urdu Nastaliq). Built for the **Fatima Fellowship Technical Challenge: Blind Spots of Frontier Models**.
 
 <p style="text-align:center;">
-  <img src="../../assets/images/projects/urdu-nastaliq-banner.jpg" alt="Urdu Nastaliq Blind Spot in Vision-Language Models banner" class="award-frame" style="width:600px; max-width:100%; height:auto; margin:8px auto;">
+  <img src="../../assets/images/projects/urdu-nastaliq-banner.jpg" alt="Urdu Nastaliq Blind Spot in Vision-Language Models banner" class="award-frame banner-frame">
 </p>
 
 <div class="action-links" style="margin-left:0;">

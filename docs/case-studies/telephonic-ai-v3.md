@@ -4,6 +4,10 @@
 
 A voice AI receptionist built for dental clinics that handles concurrent inbound phone calls, remembers returning patients, runs live tool calls mid-conversation, and hands edge cases off to human staff when needed.
 
+<p style="text-align:center;">
+  <img src="../../assets/images/projects/vera-voice-banner.svg" alt="Vera Voice architecture banner" class="award-frame banner-frame">
+</p>
+
 ---
 
 ## What It Does

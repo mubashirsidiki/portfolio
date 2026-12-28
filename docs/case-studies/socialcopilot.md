@@ -5,7 +5,7 @@
 An AI market intelligence and social media content platform that pairs live competitor research (**SocialClaw**) with an automated creative studio (**Autonomous Post Generator**). It turns competitor insights and product links into 7-day or 30-day multi-channel campaigns with captions, graphics, video ads, and a drag-and-drop calendar.
 
 <p style="text-align:center;">
-  <img src="https://pub-592b63f1aa3141a791c3816d156128bb.r2.dev/case-studies/socialcopilot-hero-cover-v2.png" alt="SocialCopilot preview" class="award-frame" style="width:600px; max-width:100%; height:auto; margin:8px auto;">
+  <img src="https://pub-592b63f1aa3141a791c3816d156128bb.r2.dev/case-studies/socialcopilot-hero-cover-v2.png" alt="SocialCopilot preview" class="award-frame banner-frame">
 </p>
 
 ---

@@ -5,7 +5,7 @@
 An autonomous multi-agent engineering crew built to modernize legacy codebases. Instead of one giant prompt, five specialized AI assistants collaborate to scan a repo, plan upgrades, rewrite outdated code, review quality, and open pull requests for human sign-off.
 
 <p style="text-align:center;">
-  <img src="https://pub-592b63f1aa3141a791c3816d156128bb.r2.dev/case-studies/codeguardian-main-preview.png" alt="CodeGuardian AI preview" class="award-frame" style="width:600px; max-width:100%; height:auto; margin:8px auto;">
+  <img src="https://pub-592b63f1aa3141a791c3816d156128bb.r2.dev/case-studies/codeguardian-main-preview.png" alt="CodeGuardian AI preview" class="award-frame banner-frame">
 </p>
 
 ---

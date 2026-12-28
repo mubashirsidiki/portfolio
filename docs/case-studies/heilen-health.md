@@ -5,7 +5,7 @@
 An automated hospital discharge reconciliation tool built for nursing homes and care facilities. It scans discharge letters, extracts medical changes, classifies medication risk into four tiers, and gives nurses a fast side-by-side approval screen, cutting paperwork time by roughly 34%.
 
 <p style="text-align:center;">
-  <img src="https://pub-592b63f1aa3141a791c3816d156128bb.r2.dev/case-studies/heilen-main-preview.png" alt="Heilen Health preview" class="award-frame" style="width:600px; max-width:100%; height:auto; margin:8px auto;">
+  <img src="https://pub-592b63f1aa3141a791c3816d156128bb.r2.dev/case-studies/heilen-main-preview.png" alt="Heilen Health preview" class="award-frame banner-frame">
 </p>
 
 ---

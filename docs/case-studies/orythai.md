@@ -5,7 +5,7 @@
 An automated local SEO discovery, audit, and outreach platform built for agencies and sales teams. It turns manual prospecting into a resumable 5-step **Lead Hunt** wizard that finds local businesses, runs technical SEO audits, generates shareable 1-page report cards, and launches multi-channel outreach.
 
 <p style="text-align:center;">
-  <img src="https://pub-592b63f1aa3141a791c3816d156128bb.r2.dev/case-studies/orythai-main-preview.png" alt="OrythAI preview" class="award-frame" style="width:600px; max-width:100%; height:auto; margin:8px auto;">
+  <img src="https://pub-592b63f1aa3141a791c3816d156128bb.r2.dev/case-studies/orythai-main-preview.png" alt="OrythAI preview" class="award-frame banner-frame">
 </p>
 
 ---

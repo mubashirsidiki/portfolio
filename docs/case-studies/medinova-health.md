@@ -5,7 +5,7 @@
 A 24/7 AI voice receptionist built for medical clinics. It answers incoming patient calls with zero hold time, books or reschedules appointments straight into the clinic calendar, handles routine questions, and immediately transfers urgent symptoms to on-call doctors.
 
 <p style="text-align:center;">
-  <img src="https://pub-592b63f1aa3141a791c3816d156128bb.r2.dev/case-studies/medinova-main-preview.png" alt="Medinova Health preview" class="award-frame" style="width:600px; max-width:100%; height:auto; margin:8px auto;">
+  <img src="https://pub-592b63f1aa3141a791c3816d156128bb.r2.dev/case-studies/medinova-main-preview.png" alt="Medinova Health preview" class="award-frame banner-frame">
 </p>
 
 <div class="action-links" style="margin-left:0;">

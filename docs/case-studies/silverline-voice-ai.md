@@ -3,7 +3,7 @@
 # Silverline: Voice AI Assistant for the Elderly
 
 <p style="text-align:center;">
-  <img src="../../assets/images/projects/silverline-banner.jpg" alt="Silverline banner" class="award-frame" style="width:600px; max-width:100%; height:auto; margin:8px auto;">
+  <img src="../../assets/images/projects/silverline-banner.jpg" alt="Silverline banner" class="award-frame banner-frame">
 </p>
 
 ---

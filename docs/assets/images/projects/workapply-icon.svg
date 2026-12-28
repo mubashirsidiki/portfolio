@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="wa-title wa-desc">
+  <title id="wa-title">WorkApply Logo</title>
+  <desc id="wa-desc">Geometric indigo and emerald upward-arrow W monogram for WorkApply, an AI job discovery and reranking platform.</desc>
+  <style>
+    .bg { fill: #ffffff; }
+    .base { fill: #1e1b4b; }
+    .primary { fill: #4f46e5; }
+    .growth { fill: #10b981; }
+  </style>
+  <rect class="bg" width="128" height="128" rx="28"/>
+  <!-- Bold modern geometric W mark -->
+  <path class="base" d="M22 36h15l13 42 14-30h0l14 30 13-42h15L86 98H72L64 80l-8 18H42L22 36z"/>
+  <!-- Upward growth / match arrow accent emerging from top right -->
+  <path class="growth" d="M84 22h22v22h-9V37.4L81.2 53.2l-6.4-6.4L90.6 31H84v-9z"/>
+  <!-- Bottom anchor dot for balance -->
+  <rect class="primary" x="48" y="104" width="32" height="6" rx="3"/>
+</svg>

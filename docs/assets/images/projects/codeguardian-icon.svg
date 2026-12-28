@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="cg-title cg-desc">
+  <title id="cg-title">CodeGuardian AI Logo</title>
+  <desc id="cg-desc">Clean navy, violet, and green shield emblem containing geometric code chevrons for CodeGuardian AI.</desc>
+  <style>
+    .bg { fill: #ffffff; }
+    .shield-dark { fill: #0f172a; }
+    .shield-split { fill: #1e293b; }
+    .violet { stroke: #a78bfa; fill: none; }
+    .green { stroke: #22c55e; fill: none; }
+    .node { fill: #22c55e; }
+  </style>
+  <rect class="bg" width="128" height="128" rx="28"/>
+  <!-- Balanced geometric shield -->
+  <path class="shield-dark" d="M64 14l42 15v29c0 27-17.8 47.4-42 56-24.2-8.6-42-29-42-56V29l42-15z"/>
+  <!-- Subtle right-half facet for depth -->
+  <path class="shield-split" d="M64 14l42 15v29c0 27-17.8 47.4-42 56V14z"/>
+  <!-- Bold < > code mark -->
+  <path class="violet" d="M52 46L36 62l16 16" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="green" d="M76 46l16 16-16 16" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Center status core -->
+  <circle class="node" cx="64" cy="62" r="6"/>
+</svg>

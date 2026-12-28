@@ -5,7 +5,7 @@
 A 100% private AI document intelligence workstation designed for law firms, legal teams, and enterprises. It lets teams search thousands of pages, summarize contracts, and compare case files with page-level citations while keeping every byte inside their own network.
 
 <p style="text-align:center;">
-  <img src="https://pub-592b63f1aa3141a791c3816d156128bb.r2.dev/case-studies/casevault-main-preview.png" alt="CaseVault preview" class="award-frame" style="width:600px; max-width:100%; height:auto; margin:8px auto;">
+  <img src="https://pub-592b63f1aa3141a791c3816d156128bb.r2.dev/case-studies/casevault-main-preview.png" alt="CaseVault preview" class="award-frame banner-frame">
 </p>
 
 ---

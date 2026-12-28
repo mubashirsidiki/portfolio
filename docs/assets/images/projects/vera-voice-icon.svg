@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="vv-title vv-desc">
+  <title id="vv-title">Vera Voice Logo</title>
+  <desc id="vv-desc">Geometric purple and teal V-shaped soundwave brand mark for Vera Voice, an AI voice receptionist for dental clinics.</desc>
+  <style>
+    .bg { fill: #ffffff; }
+    .tint { fill: #f3f0ff; }
+    .primary { fill: #6d28d9; }
+    .accent { fill: #0d9488; }
+    .highlight { fill: #8b5cf6; }
+  </style>
+  <rect class="bg" width="128" height="128" rx="28"/>
+  <circle class="tint" cx="64" cy="64" r="50"/>
+  <!-- Abstract V formed by balanced vertical audio equalizer bars -->
+  <rect class="primary" x="24" y="34" width="12" height="34" rx="6"/>
+  <rect class="highlight" x="41" y="42" width="12" height="44" rx="6"/>
+  <rect class="accent" x="58" y="30" width="12" height="68" rx="6"/>
+  <rect class="highlight" x="75" y="42" width="12" height="44" rx="6"/>
+  <rect class="primary" x="92" y="34" width="12" height="34" rx="6"/>
+  <!-- Subtle clinical pulse dot -->
+  <circle class="accent" cx="64" cy="107" r="5"/>
+</svg>
