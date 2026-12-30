@@ -7,9 +7,9 @@
 ## Work Experience
 
 <div class="exp-header">
-  <img class="exp-logo" src="../../assets/images/about/orgs/mindorbi.jpg" alt="MindOrbi logo">
+  <img class="exp-logo" src="../../assets/images/about/orgs/workapply.jpg" alt="WorkApply logo">
   <div class="exp-meta">
-    <div class="exp-company"><a href="https://www.linkedin.com/company/mindorbi/posts/" target="_blank">MindOrbi</a></div>
+    <div class="exp-company"><a href="https://www.workapply.ai/" target="_blank">WorkApply</a></div>
     <div class="exp-role">AI Product Engineer</div>
     <div class="exp-date">Oct 2025 - Present</div>
   </div>
@@ -104,23 +104,4 @@
   <li><strong>Curriculum &amp; Delivery</strong>: Designed and taught the "Applied Data Science with Python" program covering Python, databases, data analysis, exploratory data analysis (EDA), data visualization, and data science.</li>
   <li><strong>Hands-On Practice</strong>: Focused on practical classes, assignments, and real feedback so students learned by building instead of just memorizing slides.</li>
   <li><strong>Mentorship &amp; Recognition</strong>: Ran doubt-clearing sessions and career chats, and ended up winning Best Data Science Trainer of the Year.</li>
-</ul>
-
-<hr class="exp-divider">
-
-## Leadership &amp; Professional Development Fellowship
-
-<div class="exp-header">
-  <img class="exp-logo" src="../../assets/images/community-work/amal-academy-logo.jpg" alt="Amal Academy logo">
-  <div class="exp-meta">
-    <div class="exp-company"><a href="https://www.amalacademy.org/" target="_blank">Amal Academy</a></div>
-    <div class="exp-role">Career-Prep Fellow</div>
-    <div class="exp-date">July 2022 - October 2022</div>
-  </div>
-</div>
-
-<ul class="exp-list">
-  <li><strong>Selection &amp; Training</strong>: Got picked out of 5,200+ applicants for a fellowship founded by Stanford MBA grads Benje Williams and Kunal Chawla (backed by Stanford University, UNDP, and PepsiCo), finishing 150+ hours of training in communication, leadership, and career readiness.</li>
-  <li><strong>Practical Projects</strong>: Practiced interviewing, pitching, and networking through mock interviews, group presentations, and real-world scenarios with fellows from all over Pakistan.</li>
-  <li><strong>Community Capstone</strong>: Led a social action project in underserved communities in Karachi with the Imtiaz Naqvi Foundation, running interactive learning sessions and handing out stationery kits and snacks to over 50 kids.</li>
 </ul>

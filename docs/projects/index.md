@@ -16,7 +16,7 @@
   </div>
   <div class="proj-card">
     <div class="proj-card-head">
-      <img src="../assets/images/projects/workapply-icon.svg" alt="WorkApply Icon">
+      <img src="../assets/images/about/orgs/workapply.jpg" alt="WorkApply Icon">
       <div class="proj-card-title">WorkApply</div>
     </div>
     <p>Multi-platform AI app combining job scraping, custom self-hosted model training, recommendation and reranking, and content analysis.</p>

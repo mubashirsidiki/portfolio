@@ -43,6 +43,8 @@
 </div>
 
 <ul class="exp-list">
+  <li><strong>Selection &amp; Training</strong>: Got picked out of 5,200+ applicants for a fellowship founded by Stanford MBA grads Benje Williams and Kunal Chawla (backed by Stanford University, UNDP, and PepsiCo), finishing 150+ hours of training in communication, leadership, and career readiness.</li>
+  <li><strong>Practical Projects</strong>: Practiced interviewing, pitching, and networking through mock interviews, group presentations, and real-world scenarios with fellows from all over Pakistan.</li>
   <li><strong>Community Outreach</strong>: Planned and led an education-focused outreach project for underprivileged children in underserved communities in Karachi, partnering with the <a href="https://www.facebook.com/ImtiazNaqviFoundation" target="_blank">Imtiaz Naqvi Foundation</a>.</li>
   <li><strong>Learning Sessions</strong>: Ran interactive sessions focused on basic literacy, creativity, and self-expression, mixing in storytelling, drawing, and group games to keep things fun.</li>
   <li><strong>Supplies &amp; Hospitality</strong>: Handed out stationery kits (coloring books, notebooks, pencils, and learning materials) to over 50 kids, along with snacks and refreshments.</li>

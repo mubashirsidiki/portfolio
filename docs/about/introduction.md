@@ -4,7 +4,7 @@
 
 <div class="exp-meta" style="margin:0.75rem 0 1rem 0;">
   <div class="exp-role" style="font-size:1.05rem;">AI &amp; Software Engineer</div>
-  <div class="exp-date">AI Product Engineer @ <a href="https://www.linkedin.com/company/mindorbi/posts/" target="_blank">MindOrbi</a> (Oct 2025 - Present) · Karachi, Pakistan</div>
+  <div class="exp-date">AI Product Engineer @ <a href="https://www.workapply.ai/" target="_blank">WorkApply</a> (Oct 2025 - Present) · Karachi, Pakistan</div>
 </div>
 
 Hey, I'm Mubashir. I like taking messy AI ideas and turning them into clean, reliable products that people actually use. Most of my day-to-day sits between backend engineering, LLM/voice systems, computer vision, and cloud deployment, with a big focus on keeping costs predictable and knowing what the system is doing in production.
