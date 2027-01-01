@@ -76,3 +76,4 @@ tdd
 .vscode
 .venv
 .uv
+temp/
